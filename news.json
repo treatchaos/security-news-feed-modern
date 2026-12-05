@@ -1,7 +1,63 @@
 {
-  "last_updated": "2026-12-05T03:57:41Z",
+  "last_updated": "2026-12-05T12:51:39Z",
   "count": 35,
   "items": [
+    {
+      "title": "Hackers Actively Exploit Critical JetBrains TeamCity Flaw to Hijack Build Agents",
+      "link": "https://cybersecuritynews.com/teamcity-vulnerability-exploited/",
+      "date": "2026-12-05T11:52:13Z",
+      "description": "Attackers began targeting a critical vulnerability in JetBrains TeamCity On-Premises just one day after its public disclosure. The issue, tracked as CVE-2026-136858, allows an attacker without a TeamCity account to impersonate an authorized build agent. Security firm watchTowr detected exploitation attempts on December 3, 2026, through its Attacker Eye network of decoy systems. Those…",
+      "source": "cybersecuritynews.com"
+    },
+    {
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "date": "2026-12-05T11:17:01Z",
+      "description": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
+      "source": "thehackernews.com"
+    },
+    {
+      "title": "The State of Cybersecurity in the Age of AI",
+      "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "date": "2026-12-05T11:16:48Z",
+      "description": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations",
+      "source": "thehackernews.com"
+    },
+    {
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "date": "2026-12-05T11:04:59Z",
+      "description": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which",
+      "source": "thehackernews.com"
+    },
+    {
+      "title": "NIST Urges Urgent Shift to Quantum-Safe Encryption Following Anthropic AI Research",
+      "link": "https://cybersecuritynews.com/nist-quantum-vulnerable-encryption/",
+      "date": "2026-12-05T06:47:40Z",
+      "description": "The U.S. National Institute of Standards and Technology (NIST) plans to speed up the retirement of cryptography that future quantum computers could break. In a Dec. 3 statement, the agency said it would soon publish a tighter phaseout schedule and urged public and private organizations to move their highest-risk systems to post-quantum cryptography first. NIST […] The post NIST Urges Urgent…",
+      "source": "cybersecuritynews.com"
+    },
+    {
+      "title": "CISA Warns of Microsoft Azure API Authorization Vulnerability Exploited in Attacks",
+      "link": "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/",
+      "date": "2026-12-05T06:30:10Z",
+      "description": "The Cybersecurity and Infrastructure Security Agency has warned that attackers are exploiting a critical Microsoft Azure API Management vulnerability that allows unauthorized administrative operations. CISA added CVE-2026-139934 to its Known Exploited Vulnerabilities catalog on December 4, 2026, setting a December 7 remediation deadline for federal agencies covered by its requirements. The entry…",
+      "source": "cybersecuritynews.com"
+    },
+    {
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "date": "2026-12-05T05:55:22Z",
+      "description": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics",
+      "source": "thehackernews.com"
+    },
+    {
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "date": "2026-12-05T05:51:09Z",
+      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3)",
+      "source": "thehackernews.com"
+    },
     {
       "title": "G.SKILL’s Official Website Hacked to Deliver Windows Malware Via Software Downloads",
       "link": "https://cybersecuritynews.com/g-skills-official-website-hacked/",
@@ -43,13 +99,6 @@
       "date": "2026-12-04T16:25:19Z",
       "description": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
       "source": "darkreading.com"
-    },
-    {
-      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-      "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-      "date": "2026-12-04T16:16:11Z",
-      "description": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown. EAGERBEE (",
-      "source": "thehackernews.com"
     },
     {
       "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
@@ -94,39 +143,11 @@
       "source": "darkreading.com"
     },
     {
-      "title": "Hackers Exploit N-able N-central 4EverAble2Shell Flaw to Gain Root Access on IT Servers",
-      "link": "https://cybersecuritynews.com/4everable2shell-flaw/",
-      "date": "2026-12-04T14:10:29Z",
-      "description": "Hackers are exploiting 4EverAble2Shell to gain root access on vulnerable N-able N-central servers, giving them control of the operating system that runs the remote IT management platform. The first known campaign installed a Monero miner on live servers on November 12. Over the next three weeks, researchers recorded attempts to deliver a remote-control implant, look […] The post Hackers Exploit…",
-      "source": "cybersecuritynews.com"
-    },
-    {
-      "title": "DeepSeek May Restrict Open-Source AI Models Over Risks of Large-Scale Cyberattacks",
-      "link": "https://cybersecuritynews.com/deepseek-restrict-open-source-ai-models/",
-      "date": "2026-12-04T14:04:12Z",
-      "description": "DeepSeek may withhold downloads of some of its most advanced AI models if internal testing cannot show a sufficient margin of safety against risks such as large-scale cyberattacks. The Chinese AI developer set out the conditions in a new safety policy published in December. The policy does not end open releases, and DeepSeek has not […] The post DeepSeek May Restrict Open-Source AI Models Over…",
-      "source": "cybersecuritynews.com"
-    },
-    {
-      "title": "PhantomScan Malware Abuses Signed Canon Utility to Execute Malicious Code on Windows PCs",
-      "link": "https://cybersecuritynews.com/phantomscan-malware/",
-      "date": "2026-12-04T13:56:29Z",
-      "description": "PhantomScan uses a legitimate, digitally signed Canon scanning utility to run malicious code on 64-bit Windows PCs. The intrusion began with a password-protected RAR attachment sent within an existing business email conversation. Inside was a Windows shortcut disguised as a PDF. Opening the shortcut started a script that launched the Canon utility and attempted to […] The post PhantomScan…",
-      "source": "cybersecuritynews.com"
-    },
-    {
       "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
       "link": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
       "date": "2026-12-04T13:18:36Z",
       "description": "Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. The post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday appeared first on SecurityWeek.",
       "source": "securityweek.com"
-    },
-    {
-      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-      "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-      "date": "2026-12-04T12:02:04Z",
-      "description": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors",
-      "source": "thehackernews.com"
     },
     {
       "title": "DoorDash User Information Compromised in AI-Assisted Attack",
@@ -136,25 +157,11 @@
       "source": "securityweek.com"
     },
     {
-      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-      "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-      "date": "2026-12-04T11:36:14Z",
-      "description": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse. Its",
-      "source": "thehackernews.com"
-    },
-    {
       "title": "Acquia Data Breach Puts Customer Credentials at Risk",
       "link": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
       "date": "2026-12-04T11:34:01Z",
       "description": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek.",
       "source": "securityweek.com"
-    },
-    {
-      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-      "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-      "date": "2026-12-04T11:01:47Z",
-      "description": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl",
-      "source": "thehackernews.com"
     },
     {
       "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
@@ -164,45 +171,38 @@
       "source": "securityweek.com"
     },
     {
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "date": "2026-12-04T09:56:39Z",
-      "description": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
-      "source": "thehackernews.com"
-    },
-    {
       "title": "ZDI-CAN-38324: Oracle",
       "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
       "date": "2026-12-04T06:00:00Z",
-      "description": "A CVSS score 8.1 AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Yves Bieri (@yves_bieri) of Xint (@xint_official)' was reported to the affected vendor on: 2026-12-04, 0 days ago. The vendor is given until 2027-04-03 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "description": "A CVSS score 8.1 AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Yves Bieri (@yves_bieri) of Xint (@xint_official)' was reported to the affected vendor on: 2026-12-04, 1 days ago. The vendor is given until 2027-04-03 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com"
     },
     {
       "title": "ZDI-CAN-34424: Oracle",
       "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
       "date": "2026-12-04T06:00:00Z",
-      "description": "A CVSS score 5.4 AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L severity vulnerability discovered by 'fb31f50d9f833893b4d6032401f448568f3861e3897b5c7fceaac96fe3bb4859' was reported to the affected vendor on: 2026-12-04, 0 days ago. The vendor is given until 2027-04-03 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "description": "A CVSS score 5.4 AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L severity vulnerability discovered by 'fb31f50d9f833893b4d6032401f448568f3861e3897b5c7fceaac96fe3bb4859' was reported to the affected vendor on: 2026-12-04, 1 days ago. The vendor is given until 2027-04-03 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com"
     },
     {
       "title": "ZDI-CAN-34047: Quest",
       "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
       "date": "2026-12-04T06:00:00Z",
-      "description": "A CVSS score 8.8 AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Opus 4.8 driven by 06fe5fd2bc53027c4a3b7e395af0b850e7b8a044' was reported to the affected vendor on: 2026-12-04, 0 days ago. The vendor is given until 2027-04-03 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "description": "A CVSS score 8.8 AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Opus 4.8 driven by 06fe5fd2bc53027c4a3b7e395af0b850e7b8a044' was reported to the affected vendor on: 2026-12-04, 1 days ago. The vendor is given until 2027-04-03 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com"
     },
     {
       "title": "ZDI-CAN-36564: Microsoft",
       "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
       "date": "2026-12-04T06:00:00Z",
-      "description": "A CVSS score 7.3 AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:N severity vulnerability discovered by 'Vladislav Berghici & Axel Mierczuk of 1Password Research' was reported to the affected vendor on: 2026-12-04, 0 days ago. The vendor is given until 2027-04-03 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "description": "A CVSS score 7.3 AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:N severity vulnerability discovered by 'Vladislav Berghici & Axel Mierczuk of 1Password Research' was reported to the affected vendor on: 2026-12-04, 1 days ago. The vendor is given until 2027-04-03 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com"
     },
     {
       "title": "ZDI-CAN-35223: llama.cpp",
       "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
       "date": "2026-12-04T06:00:00Z",
-      "description": "A CVSS score 7.0 AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Manan Patel (0xManan)' was reported to the affected vendor on: 2026-12-04, 0 days ago. The vendor is given until 2027-04-03 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "description": "A CVSS score 7.0 AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Manan Patel (0xManan)' was reported to the affected vendor on: 2026-12-04, 1 days ago. The vendor is given until 2027-04-03 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com"
     },
     {
