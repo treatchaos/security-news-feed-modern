@@ -1,7 +1,91 @@
 {
-  "last_updated": "2026-12-07T01:35:11Z",
-  "count": 30,
+  "last_updated": "2026-12-07T10:42:36Z",
+  "count": 35,
   "items": [
+    {
+      "title": "ARTEX AI Hacking Tool Falls for Honeypot, Giving Researchers Root Access in 27 Seconds",
+      "link": "https://cybersecuritynews.com/artex-ai-hacking-tool-falls-for-honeypot/",
+      "date": "2026-12-07T10:12:03Z",
+      "description": "Security researchers at NebuSec turned the ARTEX AI hacking framework against itself, gaining root access inside its test container just 27 seconds into a lab run. The team built a set of decoy websites called ArtexPot to see what would happen when an autonomous hacking agent investigated a hostile target. In the fastest test, ARTEX […] The post ARTEX AI Hacking Tool Falls for Honeypot, Giving…",
+      "source": "cybersecuritynews.com"
+    },
+    {
+      "title": "Hackers Exploit NVIDIA GPU Flaw to Breach South Korea’s AI Data Center and Install Malware",
+      "link": "https://cybersecuritynews.com/nvidia-gpu-flaw-korea-data-center/",
+      "date": "2026-12-07T09:54:03Z",
+      "description": "NHN Cloud said an attacker exploited an NVIDIA graphics processing unit (GPU) driver vulnerability to breach South Korea’s National AI Data Center in Gwangju and install malware on some hypervisors. Investigators found that some customer virtual servers running on the affected systems had communicated with external addresses. As of December 7, 2026, the company had […] The post Hackers Exploit…",
+      "source": "cybersecuritynews.com"
+    },
+    {
+      "title": "Critical ManageEngine Applications Manager Flaw Allows Remote Command Execution Without Login",
+      "link": "https://cybersecuritynews.com/critical-manageengine-applications-manager-flaw/",
+      "date": "2026-12-07T09:51:01Z",
+      "description": "ManageEngine has patched a vulnerability in Applications Manager that lets an attacker run operating system commands on an affected server without logging in. Tracked as CVE-2026-121827, the flaw affects a management service that accepts network requests without verifying the sender. An attacker who can reach that service could run commands with the permissions of the […] The post Critical…",
+      "source": "cybersecuritynews.com"
+    },
+    {
+      "title": "Microsoft Active Directory Flaw Could Let Hackers Gain SYSTEM Privileges, PoC Released",
+      "link": "https://cybersecuritynews.com/microsoft-active-directory-flaw-poc-released/",
+      "date": "2026-12-07T09:42:39Z",
+      "description": "A public proof of concept has been released for CVE-2026-118148, a critical flaw in Microsoft Active Directory Domain Services. Microsoft says a successful attack could grant SYSTEM privileges, giving an attacker the rights Windows uses for core operating system tasks. The public demonstration shows a narrower result: it hijacks a Kerberos service identity in a […] The post Microsoft Active…",
+      "source": "cybersecuritynews.com"
+    },
+    {
+      "title": "Critical Synology NAS Flaws Could Let Hackers Read and Modify Files on Storage Servers",
+      "link": "https://cybersecuritynews.com/critical-synology-nas-flaws/",
+      "date": "2026-12-07T09:37:45Z",
+      "description": "Synology has disclosed eight vulnerabilities in the Central Management System (CMS) package for its network-attached storage (NAS) devices. The flaws could let remote attackers read or change files on affected systems, and several could disrupt service. One bug requires no login. In its December 3, 2026 advisory, Synology marked the issues as resolved and listed […] The post Critical Synology…",
+      "source": "cybersecuritynews.com"
+    },
+    {
+      "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+      "link": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+      "date": "2026-12-07T09:35:00Z",
+      "description": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256. The post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 appeared first on SecurityWeek.",
+      "source": "securityweek.com"
+    },
+    {
+      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+      "date": "2026-12-07T09:34:17Z",
+      "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+      "source": "bleepingcomputer.com"
+    },
+    {
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "date": "2026-12-07T08:30:41Z",
+      "description": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+      "source": "bleepingcomputer.com"
+    },
+    {
+      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+      "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+      "date": "2026-12-07T08:28:10Z",
+      "description": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the spear-phishing attacks primarily include government entities, telecommunications",
+      "source": "thehackernews.com"
+    },
+    {
+      "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+      "link": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+      "date": "2026-12-07T07:48:45Z",
+      "description": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf. The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek.",
+      "source": "securityweek.com"
+    },
+    {
+      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "date": "2026-12-07T06:16:21Z",
+      "description": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects",
+      "source": "thehackernews.com"
+    },
+    {
+      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "date": "2026-12-07T05:42:14Z",
+      "description": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,",
+      "source": "thehackernews.com"
+    },
     {
       "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
       "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
@@ -24,20 +108,6 @@
       "source": "bleepingcomputer.com"
     },
     {
-      "title": "FBI urges automated defenses against AI-powered cyberattacks",
-      "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-      "date": "2026-12-06T17:23:14Z",
-      "description": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
-      "source": "bleepingcomputer.com"
-    },
-    {
-      "title": "Monash IVF data breach exposes fertility, patient data",
-      "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-      "date": "2026-12-06T15:13:25Z",
-      "description": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
-      "source": "bleepingcomputer.com"
-    },
-    {
       "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
       "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
       "date": "2026-12-05T18:48:22Z",
@@ -56,27 +126,6 @@
       "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
       "date": "2026-12-05T17:28:53Z",
       "description": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
-      "source": "thehackernews.com"
-    },
-    {
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "date": "2026-12-05T11:17:01Z",
-      "description": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
-      "source": "thehackernews.com"
-    },
-    {
-      "title": "The State of Cybersecurity in the Age of AI",
-      "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-      "date": "2026-12-05T11:16:48Z",
-      "description": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations",
-      "source": "thehackernews.com"
-    },
-    {
-      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-      "date": "2026-12-05T11:04:59Z",
-      "description": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which",
       "source": "thehackernews.com"
     },
     {
@@ -129,52 +178,38 @@
       "source": "securityweek.com"
     },
     {
-      "title": "DoorDash User Information Compromised in AI-Assisted Attack",
-      "link": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
-      "date": "2026-12-04T11:50:11Z",
-      "description": "The attackers accessed names, email addresses, phone numbers, and delivery locations. The post DoorDash User Information Compromised in AI-Assisted Attack appeared first on SecurityWeek.",
-      "source": "securityweek.com"
-    },
-    {
-      "title": "Acquia Data Breach Puts Customer Credentials at Risk",
-      "link": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
-      "date": "2026-12-04T11:34:01Z",
-      "description": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek.",
-      "source": "securityweek.com"
-    },
-    {
       "title": "ZDI-CAN-38324: Oracle",
       "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
       "date": "2026-12-04T06:00:00Z",
-      "description": "A CVSS score 8.1 AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Yves Bieri (@yves_bieri) of Xint (@xint_official)' was reported to the affected vendor on: 2026-12-04, 2 days ago. The vendor is given until 2027-04-03 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "description": "A CVSS score 8.1 AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Yves Bieri (@yves_bieri) of Xint (@xint_official)' was reported to the affected vendor on: 2026-12-04, 3 days ago. The vendor is given until 2027-04-03 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com"
     },
     {
       "title": "ZDI-CAN-34424: Oracle",
       "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
       "date": "2026-12-04T06:00:00Z",
-      "description": "A CVSS score 5.4 AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L severity vulnerability discovered by 'fb31f50d9f833893b4d6032401f448568f3861e3897b5c7fceaac96fe3bb4859' was reported to the affected vendor on: 2026-12-04, 2 days ago. The vendor is given until 2027-04-03 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "description": "A CVSS score 5.4 AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L severity vulnerability discovered by 'fb31f50d9f833893b4d6032401f448568f3861e3897b5c7fceaac96fe3bb4859' was reported to the affected vendor on: 2026-12-04, 3 days ago. The vendor is given until 2027-04-03 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com"
     },
     {
       "title": "ZDI-CAN-34047: Quest",
       "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
       "date": "2026-12-04T06:00:00Z",
-      "description": "A CVSS score 8.8 AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Opus 4.8 driven by 06fe5fd2bc53027c4a3b7e395af0b850e7b8a044' was reported to the affected vendor on: 2026-12-04, 2 days ago. The vendor is given until 2027-04-03 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "description": "A CVSS score 8.8 AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Opus 4.8 driven by 06fe5fd2bc53027c4a3b7e395af0b850e7b8a044' was reported to the affected vendor on: 2026-12-04, 3 days ago. The vendor is given until 2027-04-03 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com"
     },
     {
       "title": "ZDI-CAN-36564: Microsoft",
       "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
       "date": "2026-12-04T06:00:00Z",
-      "description": "A CVSS score 7.3 AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:N severity vulnerability discovered by 'Vladislav Berghici & Axel Mierczuk of 1Password Research' was reported to the affected vendor on: 2026-12-04, 2 days ago. The vendor is given until 2027-04-03 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "description": "A CVSS score 7.3 AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:N severity vulnerability discovered by 'Vladislav Berghici & Axel Mierczuk of 1Password Research' was reported to the affected vendor on: 2026-12-04, 3 days ago. The vendor is given until 2027-04-03 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com"
     },
     {
       "title": "ZDI-CAN-35223: llama.cpp",
       "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
       "date": "2026-12-04T06:00:00Z",
-      "description": "A CVSS score 7.0 AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Manan Patel (0xManan)' was reported to the affected vendor on: 2026-12-04, 2 days ago. The vendor is given until 2027-04-03 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "description": "A CVSS score 7.0 AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Manan Patel (0xManan)' was reported to the affected vendor on: 2026-12-04, 3 days ago. The vendor is given until 2027-04-03 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com"
     },
     {

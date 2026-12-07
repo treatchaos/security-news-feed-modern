@@ -1,8 +1,128 @@
 {
-  "last_updated": "2026-12-07T01:35:11Z",
+  "last_updated": "2026-12-07T10:42:36Z",
   "retention_days": 90,
-  "count": 3082,
+  "count": 3094,
   "items": [
+    {
+      "id": "70497401af23428169378769dcd38599cbf6b166",
+      "title": "ARTEX AI Hacking Tool Falls for Honeypot, Giving Researchers Root Access in 27 Seconds",
+      "link": "https://cybersecuritynews.com/artex-ai-hacking-tool-falls-for-honeypot/",
+      "date": "2026-12-07T10:12:03Z",
+      "description": "Security researchers at NebuSec turned the ARTEX AI hacking framework against itself, gaining root access inside its test container just 27 seconds into a lab run. The team built a set of decoy websites called ArtexPot to see what would happen when an autonomous hacking agent investigated a hostile target. In the fastest test, ARTEX […] The post ARTEX AI Hacking Tool Falls for Honeypot, Giving…",
+      "source": "cybersecuritynews.com",
+      "first_seen": "2026-12-07T10:42:36Z",
+      "last_seen": "2026-12-07T10:42:36Z"
+    },
+    {
+      "id": "74549cf9d9f756c289e37679564b0e53a120216b",
+      "title": "Hackers Exploit NVIDIA GPU Flaw to Breach South Korea’s AI Data Center and Install Malware",
+      "link": "https://cybersecuritynews.com/nvidia-gpu-flaw-korea-data-center/",
+      "date": "2026-12-07T09:54:03Z",
+      "description": "NHN Cloud said an attacker exploited an NVIDIA graphics processing unit (GPU) driver vulnerability to breach South Korea’s National AI Data Center in Gwangju and install malware on some hypervisors. Investigators found that some customer virtual servers running on the affected systems had communicated with external addresses. As of December 7, 2026, the company had […] The post Hackers Exploit…",
+      "source": "cybersecuritynews.com",
+      "first_seen": "2026-12-07T10:42:36Z",
+      "last_seen": "2026-12-07T10:42:36Z"
+    },
+    {
+      "id": "b58cf4cec13838837b62acc4f87d8ddd384fe873",
+      "title": "Critical ManageEngine Applications Manager Flaw Allows Remote Command Execution Without Login",
+      "link": "https://cybersecuritynews.com/critical-manageengine-applications-manager-flaw/",
+      "date": "2026-12-07T09:51:01Z",
+      "description": "ManageEngine has patched a vulnerability in Applications Manager that lets an attacker run operating system commands on an affected server without logging in. Tracked as CVE-2026-121827, the flaw affects a management service that accepts network requests without verifying the sender. An attacker who can reach that service could run commands with the permissions of the […] The post Critical…",
+      "source": "cybersecuritynews.com",
+      "first_seen": "2026-12-07T10:42:36Z",
+      "last_seen": "2026-12-07T10:42:36Z"
+    },
+    {
+      "id": "13b2cb96c93fc80da556e994344267a25477d5c9",
+      "title": "Microsoft Active Directory Flaw Could Let Hackers Gain SYSTEM Privileges, PoC Released",
+      "link": "https://cybersecuritynews.com/microsoft-active-directory-flaw-poc-released/",
+      "date": "2026-12-07T09:42:39Z",
+      "description": "A public proof of concept has been released for CVE-2026-118148, a critical flaw in Microsoft Active Directory Domain Services. Microsoft says a successful attack could grant SYSTEM privileges, giving an attacker the rights Windows uses for core operating system tasks. The public demonstration shows a narrower result: it hijacks a Kerberos service identity in a […] The post Microsoft Active…",
+      "source": "cybersecuritynews.com",
+      "first_seen": "2026-12-07T10:42:36Z",
+      "last_seen": "2026-12-07T10:42:36Z"
+    },
+    {
+      "id": "535ded583022afb93061cee4f0bccd4a142e752d",
+      "title": "Critical Synology NAS Flaws Could Let Hackers Read and Modify Files on Storage Servers",
+      "link": "https://cybersecuritynews.com/critical-synology-nas-flaws/",
+      "date": "2026-12-07T09:37:45Z",
+      "description": "Synology has disclosed eight vulnerabilities in the Central Management System (CMS) package for its network-attached storage (NAS) devices. The flaws could let remote attackers read or change files on affected systems, and several could disrupt service. One bug requires no login. In its December 3, 2026 advisory, Synology marked the issues as resolved and listed […] The post Critical Synology…",
+      "source": "cybersecuritynews.com",
+      "first_seen": "2026-12-07T10:42:36Z",
+      "last_seen": "2026-12-07T10:42:36Z"
+    },
+    {
+      "id": "484515a7375fd5df0b0006561bd1bf205e741f3f",
+      "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+      "link": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+      "date": "2026-12-07T09:35:00Z",
+      "description": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256. The post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 appeared first on SecurityWeek.",
+      "source": "securityweek.com",
+      "first_seen": "2026-12-07T10:42:36Z",
+      "last_seen": "2026-12-07T10:42:36Z"
+    },
+    {
+      "id": "df92e411029873bce1de8b81bfa73358cf76d7a5",
+      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+      "date": "2026-12-07T09:34:17Z",
+      "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+      "source": "bleepingcomputer.com",
+      "first_seen": "2026-12-07T10:42:36Z",
+      "last_seen": "2026-12-07T10:42:36Z"
+    },
+    {
+      "id": "77cbb6eed0e9e2123e36588501c2f579ef265fe9",
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "date": "2026-12-07T08:30:41Z",
+      "description": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+      "source": "bleepingcomputer.com",
+      "first_seen": "2026-12-07T10:42:36Z",
+      "last_seen": "2026-12-07T10:42:36Z"
+    },
+    {
+      "id": "6347e9a01d0b37d0d5d3c750805d98c23b5c5e0e",
+      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+      "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+      "date": "2026-12-07T08:28:10Z",
+      "description": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the spear-phishing attacks primarily include government entities, telecommunications",
+      "source": "thehackernews.com",
+      "first_seen": "2026-12-07T10:42:36Z",
+      "last_seen": "2026-12-07T10:42:36Z"
+    },
+    {
+      "id": "d2941d400164f0e9425c4233bce1245e70a7b0f6",
+      "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+      "link": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+      "date": "2026-12-07T07:48:45Z",
+      "description": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf. The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek.",
+      "source": "securityweek.com",
+      "first_seen": "2026-12-07T10:42:36Z",
+      "last_seen": "2026-12-07T10:42:36Z"
+    },
+    {
+      "id": "c9351d3fded7ba66ee538566cca5935a8ed1772a",
+      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "date": "2026-12-07T06:16:21Z",
+      "description": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects",
+      "source": "thehackernews.com",
+      "first_seen": "2026-12-07T10:42:36Z",
+      "last_seen": "2026-12-07T10:42:36Z"
+    },
+    {
+      "id": "25779ecf761bb885ce67655becb3f446382f3bb6",
+      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "date": "2026-12-07T05:42:14Z",
+      "description": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,",
+      "source": "thehackernews.com",
+      "first_seen": "2026-12-07T10:42:36Z",
+      "last_seen": "2026-12-07T10:42:36Z"
+    },
     {
       "id": "9707e53cdc91d90a90af1838d7932c2d025b07b6",
       "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
@@ -11,7 +131,7 @@
       "description": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
       "source": "bleepingcomputer.com",
       "first_seen": "2026-12-07T01:35:11Z",
-      "last_seen": "2026-12-07T01:35:11Z"
+      "last_seen": "2026-12-07T10:42:36Z"
     },
     {
       "id": "5cf19e99135a51c5a39d82a6df9f182c89b63d17",
@@ -21,7 +141,7 @@
       "description": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
       "source": "bleepingcomputer.com",
       "first_seen": "2026-12-07T01:35:11Z",
-      "last_seen": "2026-12-07T01:35:11Z"
+      "last_seen": "2026-12-07T10:42:36Z"
     },
     {
       "id": "6337138fb5c155bcca00a0203316937c7470a368",
@@ -31,7 +151,7 @@
       "description": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
       "source": "bleepingcomputer.com",
       "first_seen": "2026-12-06T19:38:42Z",
-      "last_seen": "2026-12-07T01:35:11Z"
+      "last_seen": "2026-12-07T10:42:36Z"
     },
     {
       "id": "0e144ca5dba3f4eb3b92f0232f6b62439495e7b7",
@@ -111,7 +231,7 @@
       "description": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek.",
       "source": "securityweek.com",
       "first_seen": "2026-12-05T21:00:38Z",
-      "last_seen": "2026-12-07T01:35:11Z"
+      "last_seen": "2026-12-07T10:42:36Z"
     },
     {
       "id": "aa394891055c189e2894afe461ba52874d9efd71",
@@ -131,7 +251,7 @@
       "description": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to",
       "source": "thehackernews.com",
       "first_seen": "2026-12-05T21:00:38Z",
-      "last_seen": "2026-12-07T01:35:11Z"
+      "last_seen": "2026-12-07T10:42:36Z"
     },
     {
       "id": "159a096b22ff2ed69ad0570bc3a99672e3dd0d7a",
@@ -141,7 +261,7 @@
       "description": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
       "source": "thehackernews.com",
       "first_seen": "2026-12-05T21:00:38Z",
-      "last_seen": "2026-12-07T01:35:11Z"
+      "last_seen": "2026-12-07T10:42:36Z"
     },
     {
       "id": "20fb954878d129d8111f8c31cedc18cc26edac89",
@@ -261,7 +381,7 @@
       "description": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
       "source": "darkreading.com",
       "first_seen": "2026-12-04T22:52:27Z",
-      "last_seen": "2026-12-07T01:35:11Z"
+      "last_seen": "2026-12-07T10:42:36Z"
     },
     {
       "id": "66192394d00df1f05d6df11e2afdea99df8b5392",
@@ -281,7 +401,7 @@
       "description": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
       "source": "darkreading.com",
       "first_seen": "2026-12-05T21:00:38Z",
-      "last_seen": "2026-12-07T01:35:11Z"
+      "last_seen": "2026-12-07T10:42:36Z"
     },
     {
       "id": "9efcfb94707aa6d5c359f7f2f61c71de50f0d53e",
@@ -291,7 +411,7 @@
       "description": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
       "source": "darkreading.com",
       "first_seen": "2026-12-05T21:00:38Z",
-      "last_seen": "2026-12-07T01:35:11Z"
+      "last_seen": "2026-12-07T10:42:36Z"
     },
     {
       "id": "2abeb47ff854f72570b6620b94b61594b1875b3d",
@@ -311,7 +431,7 @@
       "description": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
       "source": "darkreading.com",
       "first_seen": "2026-12-04T22:52:27Z",
-      "last_seen": "2026-12-07T01:35:11Z"
+      "last_seen": "2026-12-07T10:42:36Z"
     },
     {
       "id": "db97898f0308fc290594c3d734ab148b3b78294b",
@@ -331,7 +451,7 @@
       "description": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw. The post In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities appeared first on SecurityWeek.",
       "source": "securityweek.com",
       "first_seen": "2026-12-04T15:30:07Z",
-      "last_seen": "2026-12-07T01:35:11Z"
+      "last_seen": "2026-12-07T10:42:36Z"
     },
     {
       "id": "b8fd12a96d56174bbd4ba43b29d1b8ea81ac23db",
@@ -351,7 +471,7 @@
       "description": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
       "source": "darkreading.com",
       "first_seen": "2026-12-04T15:30:07Z",
-      "last_seen": "2026-12-07T01:35:11Z"
+      "last_seen": "2026-12-07T10:42:36Z"
     },
     {
       "id": "24e1ffdf057d15b6f1974b16e296d654be90ed89",
@@ -431,7 +551,7 @@
       "description": "Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. The post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday appeared first on SecurityWeek.",
       "source": "securityweek.com",
       "first_seen": "2026-12-04T15:30:07Z",
-      "last_seen": "2026-12-07T01:35:11Z"
+      "last_seen": "2026-12-07T10:42:36Z"
     },
     {
       "id": "868265283b083695af911e293752c6974cdbeb50",
@@ -551,7 +671,7 @@
       "description": "A CVSS score 8.1 AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Yves Bieri (@yves_bieri) of Xint (@xint_official)' was reported to the affected vendor on: 2026-12-04, 0 days ago. The vendor is given until 2027-04-03 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com",
       "first_seen": "2026-12-04T22:52:27Z",
-      "last_seen": "2026-12-07T01:35:11Z"
+      "last_seen": "2026-12-07T10:42:36Z"
     },
     {
       "id": "fdfd5fc6566e6ddab394f26706a843e3a24fd5e8",
@@ -561,7 +681,7 @@
       "description": "A CVSS score 5.4 AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L severity vulnerability discovered by 'fb31f50d9f833893b4d6032401f448568f3861e3897b5c7fceaac96fe3bb4859' was reported to the affected vendor on: 2026-12-04, 0 days ago. The vendor is given until 2027-04-03 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com",
       "first_seen": "2026-12-04T22:52:27Z",
-      "last_seen": "2026-12-07T01:35:11Z"
+      "last_seen": "2026-12-07T10:42:36Z"
     },
     {
       "id": "77d2bf909e174a113a6caa04dcbbd864dbb9b5f4",
@@ -581,7 +701,7 @@
       "description": "A CVSS score 8.8 AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Opus 4.8 driven by 06fe5fd2bc53027c4a3b7e395af0b850e7b8a044' was reported to the affected vendor on: 2026-12-04, 0 days ago. The vendor is given until 2027-04-03 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com",
       "first_seen": "2026-12-05T03:57:41Z",
-      "last_seen": "2026-12-07T01:35:11Z"
+      "last_seen": "2026-12-07T10:42:36Z"
     },
     {
       "id": "310a284a1a7c24b03ac4343cc570ff75bb8ad769",
@@ -591,7 +711,7 @@
       "description": "A CVSS score 7.3 AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:N severity vulnerability discovered by 'Vladislav Berghici & Axel Mierczuk of 1Password Research' was reported to the affected vendor on: 2026-12-04, 0 days ago. The vendor is given until 2027-04-03 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com",
       "first_seen": "2026-12-05T03:57:41Z",
-      "last_seen": "2026-12-07T01:35:11Z"
+      "last_seen": "2026-12-07T10:42:36Z"
     },
     {
       "id": "0821f04919e5c4256e873ba4fe1519a707f272ff",
@@ -601,7 +721,7 @@
       "description": "A CVSS score 7.0 AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Manan Patel (0xManan)' was reported to the affected vendor on: 2026-12-04, 0 days ago. The vendor is given until 2027-04-03 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com",
       "first_seen": "2026-12-05T03:57:41Z",
-      "last_seen": "2026-12-07T01:35:11Z"
+      "last_seen": "2026-12-07T10:42:36Z"
     },
     {
       "id": "66f0d8c11891602ca34c6e5a9ee01cf5eb855b9e",
@@ -30781,7 +30901,7 @@
       "description": "2.5 million people were affected, in a breach that could spell more trouble down the line.",
       "source": "threatpost.com",
       "first_seen": "2026-11-06T21:51:30Z",
-      "last_seen": "2026-12-07T01:35:11Z"
+      "last_seen": "2026-12-07T10:42:36Z"
     },
     {
       "id": "4140c7a34b0ba94ad2e6b0cae9f59b0cb9bfffea",
@@ -30791,7 +30911,7 @@
       "description": "Researchers uncover a watering hole attack likely carried out by APT TA423, which attempts to plant the ScanBox JavaScript-based reconnaissance tool.",
       "source": "threatpost.com",
       "first_seen": "2026-11-06T21:51:30Z",
-      "last_seen": "2026-12-07T01:35:11Z"
+      "last_seen": "2026-12-07T10:42:36Z"
     },
     {
       "id": "9359ee40a641a4b565080313045f1d7e7fe6552b",
@@ -30801,7 +30921,7 @@
       "description": "Over 130 companies tangled in sprawling phishing campaign that spoofed a multi-factor authentication system.",
       "source": "threatpost.com",
       "first_seen": "2026-11-06T21:51:30Z",
-      "last_seen": "2026-12-07T01:35:11Z"
+      "last_seen": "2026-12-07T10:42:36Z"
     },
     {
       "id": "b4ccef0737cd4050d65241bf754072030b6b5e6a",
@@ -30811,7 +30931,7 @@
       "description": "Lockbit is by far this summer’s most prolific ransomware group, trailed by two offshoots of the Conti group.",
       "source": "threatpost.com",
       "first_seen": "2026-11-06T21:51:30Z",
-      "last_seen": "2026-12-07T01:35:11Z"
+      "last_seen": "2026-12-07T10:42:36Z"
     },
     {
       "id": "12ee113fc8fce91f6d7fb28deab2b1ad20061ec7",
@@ -30821,7 +30941,7 @@
       "description": "Tens of thousands of cameras have failed to patch a critical, 11-month-old CVE, leaving thousands of organizations exposed.",
       "source": "threatpost.com",
       "first_seen": "2026-11-06T21:51:30Z",
-      "last_seen": "2026-12-07T01:35:11Z"
+      "last_seen": "2026-12-07T10:42:36Z"
     }
   ]
 }
