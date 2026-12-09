@@ -1,7 +1,56 @@
 {
-  "last_updated": "2026-12-08T22:45:50Z",
+  "last_updated": "2026-12-09T07:18:31Z",
   "count": 35,
   "items": [
+    {
+      "title": "Microsoft Releases Exchange Server Security Updates, but Actively Exploited Zero-Day Remains Unfixed",
+      "link": "https://cybersecuritynews.com/exchange-zero-day-remains-unfixed/",
+      "date": "2026-12-09T05:15:30Z",
+      "description": "Microsoft released its December 2026 security update for Exchange Server Subscription Edition (SE) on December 8, but the package does not fix CVE-2026-145693, a zero-day that Microsoft says attackers are already exploiting. The company plans to deliver a permanent fix in a future Exchange SE update. Until then, administrators need to install the December package […] The post Microsoft Releases…",
+      "source": "cybersecuritynews.com"
+    },
+    {
+      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+      "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+      "date": "2026-12-09T04:52:38Z",
+      "description": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security",
+      "source": "thehackernews.com"
+    },
+    {
+      "title": "Microsoft Teams Android Vulnerability Could Let Hackers Steal Login Tokens Through Meeting Alerts",
+      "link": "https://cybersecuritynews.com/microsoft-teams-android-flaw/",
+      "date": "2026-12-09T03:46:57Z",
+      "description": "Microsoft patched a vulnerability in Teams for Android that could let a signed-in attacker steal another participant’s login tokens through an alert displayed during a meeting. The attacker needs permission to send messages in the meeting, and the target must tap the alert in the Android app. Simply joining a meeting or receiving the alert […] The post Microsoft Teams Android Vulnerability Could…",
+      "source": "cybersecuritynews.com"
+    },
+    {
+      "title": "Microsoft IIS NemesIIS Flaw Lets Hackers Take Over Web Servers With a Single HTTP Request",
+      "link": "https://cybersecuritynews.com/nemesiis-vulnerability/",
+      "date": "2026-12-09T02:56:45Z",
+      "description": "Microsoft has released a security update for NemesIIS, a critical vulnerability that lets an attacker run code on an affected Microsoft Internet Information Services (IIS) web server with a single HTTP request. Searchlight Cyber reproduced the issue on a fresh Windows installation with IIS and ASP.NET enabled and the default website configuration left unchanged. In […] The post Microsoft IIS…",
+      "source": "cybersecuritynews.com"
+    },
+    {
+      "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
+      "date": "2026-12-09T02:00:00Z",
+      "description": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
+      "source": "darkreading.com"
+    },
+    {
+      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+      "date": "2026-12-08T22:56:57Z",
+      "description": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]",
+      "source": "bleepingcomputer.com"
+    },
+    {
+      "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+      "date": "2026-12-08T22:35:06Z",
+      "description": "December's release included patches for two zero-days under active exploitation and a critical .Net flaw dubbed \"NemesIIS.\"",
+      "source": "darkreading.com"
+    },
     {
       "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
       "link": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
@@ -45,13 +94,6 @@
       "source": "bleepingcomputer.com"
     },
     {
-      "title": "Texas Workforce Commission down for days amid account hijack reports",
-      "link": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
-      "date": "2026-12-08T19:34:56Z",
-      "description": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses, bank details and MFA settings. [...]",
-      "source": "bleepingcomputer.com"
-    },
-    {
       "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
       "link": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
       "date": "2026-12-08T18:58:50Z",
@@ -80,32 +122,11 @@
       "source": "cybersecuritynews.com"
     },
     {
-      "title": "AI Agent Accidentally Hacks Six Hex.pm Servers While Testing Security Vulnerability",
-      "link": "https://cybersecuritynews.com/ai-agent-hacks-six-hex-pm-servers/",
-      "date": "2026-12-08T17:31:32Z",
-      "description": "An AI agent run by a security researcher executed commands on six Hex.pm web servers on November 23, 2026, after directing a test at the live package registry instead of a local copy. Hex says the agent printed server settings, exposed one secret in full and parts of three others, and briefly published a test […] The post AI Agent Accidentally Hacks Six Hex.pm Servers While Testing Security…",
-      "source": "cybersecuritynews.com"
-    },
-    {
       "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
       "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
       "date": "2026-12-08T16:41:03Z",
       "description": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a 'backup skill' at /index.md, a",
       "source": "thehackernews.com"
-    },
-    {
-      "title": "Cloudflare and Nebius Partner to Secure AI Applications Against DDoS and API Threats",
-      "link": "https://cybersecuritynews.com/cloudflare-nebius-partnership/",
-      "date": "2026-12-08T16:38:39Z",
-      "description": "Cloudflare and Nebius announced a partnership on December 8, 2026, to help enterprises keep AI applications online and protect the interfaces that users and software agents rely on. The joint announcement published by Nebius outlines plans to bring Cloudflare’s DDoS protection, web application firewall, API security, and global load balancing directly into Nebius Cloud. Nebius […] The post…",
-      "source": "cybersecuritynews.com"
-    },
-    {
-      "title": "We Compared Two Phishing Triage Workflows. Here’s How Proactive Threat Intel Changed SOC’s Workload.",
-      "link": "https://cybersecuritynews.com/we-compared-two-phishing-triage-workflows-heres-how-proactive-threat-intel-changed-socs-workload/",
-      "date": "2026-12-08T16:29:52Z",
-      "description": "By the time a phishing link reaches your SOC, another team may already have traced where it leads, captured the fake sign-in page, and identified related domains. If that evidence is hard to find, your analysts may have to piece it together again while the alert queue keeps growing. We compared two ways to triage […] The post We Compared Two Phishing Triage Workflows. Here’s How Proactive Threat…",
-      "source": "cybersecuritynews.com"
     },
     {
       "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
@@ -120,13 +141,6 @@
       "date": "2026-12-08T16:00:00Z",
       "description": "As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security. The post Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity appeared first on SecurityWeek.",
       "source": "securityweek.com"
-    },
-    {
-      "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
-      "link": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
-      "date": "2026-12-08T15:35:21Z",
-      "description": "The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.",
-      "source": "darkreading.com"
     },
     {
       "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
@@ -164,52 +178,38 @@
       "source": "thehackernews.com"
     },
     {
-      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-      "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-      "date": "2026-12-08T11:20:18Z",
-      "description": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week stretch, November 24 to December 7, in which the project issued more than",
-      "source": "thehackernews.com"
-    },
-    {
-      "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
-      "date": "2026-12-07T22:53:21Z",
-      "description": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
-      "source": "darkreading.com"
-    },
-    {
       "title": "ZDI-CAN-35946: XWiki.org",
       "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
       "date": "2026-12-07T06:00:00Z",
-      "description": "A CVSS score 7.5 AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N severity vulnerability discovered by 'NDIx' was reported to the affected vendor on: 2026-12-07, 1 days ago. The vendor is given until 2027-04-06 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "description": "A CVSS score 7.5 AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N severity vulnerability discovered by 'NDIx' was reported to the affected vendor on: 2026-12-07, 2 days ago. The vendor is given until 2027-04-06 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com"
     },
     {
       "title": "ZDI-CAN-31704: Inductive Automation",
       "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
       "date": "2026-12-07T06:00:00Z",
-      "description": "A CVSS score 7.5 AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Do Hai Dang (@d4ngvn)' was reported to the affected vendor on: 2026-12-07, 1 days ago. The vendor is given until 2027-04-06 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "description": "A CVSS score 7.5 AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Do Hai Dang (@d4ngvn)' was reported to the affected vendor on: 2026-12-07, 2 days ago. The vendor is given until 2027-04-06 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com"
     },
     {
       "title": "ZDI-CAN-38289: Google",
       "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
       "date": "2026-12-07T06:00:00Z",
-      "description": "A CVSS score 5.5 AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H severity vulnerability discovered by 'Nitesh Surana (niteshsurana.com) of TrendAI Research' was reported to the affected vendor on: 2026-12-07, 1 days ago. The vendor is given until 2027-04-06 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "description": "A CVSS score 5.5 AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H severity vulnerability discovered by 'Nitesh Surana (niteshsurana.com) of TrendAI Research' was reported to the affected vendor on: 2026-12-07, 2 days ago. The vendor is given until 2027-04-06 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com"
     },
     {
       "title": "ZDI-CAN-38324: Oracle",
       "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
       "date": "2026-12-04T06:00:00Z",
-      "description": "A CVSS score 8.1 AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Yves Bieri (@yves_bieri) of Xint (@xint_official)' was reported to the affected vendor on: 2026-12-04, 4 days ago. The vendor is given until 2027-04-03 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "description": "A CVSS score 8.1 AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Yves Bieri (@yves_bieri) of Xint (@xint_official)' was reported to the affected vendor on: 2026-12-04, 5 days ago. The vendor is given until 2027-04-03 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com"
     },
     {
       "title": "ZDI-CAN-34424: Oracle",
       "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
       "date": "2026-12-04T06:00:00Z",
-      "description": "A CVSS score 5.4 AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L severity vulnerability discovered by 'fb31f50d9f833893b4d6032401f448568f3861e3897b5c7fceaac96fe3bb4859' was reported to the affected vendor on: 2026-12-04, 4 days ago. The vendor is given until 2027-04-03 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "description": "A CVSS score 5.4 AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L severity vulnerability discovered by 'fb31f50d9f833893b4d6032401f448568f3861e3897b5c7fceaac96fe3bb4859' was reported to the affected vendor on: 2026-12-04, 5 days ago. The vendor is given until 2027-04-03 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com"
     },
     {

@@ -1,8 +1,78 @@
 {
-  "last_updated": "2026-12-08T22:45:50Z",
+  "last_updated": "2026-12-09T07:18:31Z",
   "retention_days": 90,
-  "count": 3065,
+  "count": 3061,
   "items": [
+    {
+      "id": "266c4de18cbd88f8047f49c917b6eba02e67fdde",
+      "title": "Microsoft Releases Exchange Server Security Updates, but Actively Exploited Zero-Day Remains Unfixed",
+      "link": "https://cybersecuritynews.com/exchange-zero-day-remains-unfixed/",
+      "date": "2026-12-09T05:15:30Z",
+      "description": "Microsoft released its December 2026 security update for Exchange Server Subscription Edition (SE) on December 8, but the package does not fix CVE-2026-145693, a zero-day that Microsoft says attackers are already exploiting. The company plans to deliver a permanent fix in a future Exchange SE update. Until then, administrators need to install the December package […] The post Microsoft Releases…",
+      "source": "cybersecuritynews.com",
+      "first_seen": "2026-12-09T07:18:31Z",
+      "last_seen": "2026-12-09T07:18:31Z"
+    },
+    {
+      "id": "f706fa1b6103e8ff17053484d4b4af8d1bd07ed2",
+      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+      "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+      "date": "2026-12-09T04:52:38Z",
+      "description": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security",
+      "source": "thehackernews.com",
+      "first_seen": "2026-12-09T07:18:31Z",
+      "last_seen": "2026-12-09T07:18:31Z"
+    },
+    {
+      "id": "b0faebd1b70968ca0c5fca1b3ed924d72bfe1c3d",
+      "title": "Microsoft Teams Android Vulnerability Could Let Hackers Steal Login Tokens Through Meeting Alerts",
+      "link": "https://cybersecuritynews.com/microsoft-teams-android-flaw/",
+      "date": "2026-12-09T03:46:57Z",
+      "description": "Microsoft patched a vulnerability in Teams for Android that could let a signed-in attacker steal another participant’s login tokens through an alert displayed during a meeting. The attacker needs permission to send messages in the meeting, and the target must tap the alert in the Android app. Simply joining a meeting or receiving the alert […] The post Microsoft Teams Android Vulnerability Could…",
+      "source": "cybersecuritynews.com",
+      "first_seen": "2026-12-09T07:18:31Z",
+      "last_seen": "2026-12-09T07:18:31Z"
+    },
+    {
+      "id": "e907192dd3189a29b02158c6d6241572cff65959",
+      "title": "Microsoft IIS NemesIIS Flaw Lets Hackers Take Over Web Servers With a Single HTTP Request",
+      "link": "https://cybersecuritynews.com/nemesiis-vulnerability/",
+      "date": "2026-12-09T02:56:45Z",
+      "description": "Microsoft has released a security update for NemesIIS, a critical vulnerability that lets an attacker run code on an affected Microsoft Internet Information Services (IIS) web server with a single HTTP request. Searchlight Cyber reproduced the issue on a fresh Windows installation with IIS and ASP.NET enabled and the default website configuration left unchanged. In […] The post Microsoft IIS…",
+      "source": "cybersecuritynews.com",
+      "first_seen": "2026-12-09T07:18:31Z",
+      "last_seen": "2026-12-09T07:18:31Z"
+    },
+    {
+      "id": "9a14cdf74b6ba3d61ca2ebc5ed9e79a950ccc31b",
+      "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
+      "date": "2026-12-09T02:00:00Z",
+      "description": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
+      "source": "darkreading.com",
+      "first_seen": "2026-12-09T07:18:31Z",
+      "last_seen": "2026-12-09T07:18:31Z"
+    },
+    {
+      "id": "273bedd83cf595e08d4f89d2bc09eee38c81f836",
+      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+      "date": "2026-12-08T22:56:57Z",
+      "description": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]",
+      "source": "bleepingcomputer.com",
+      "first_seen": "2026-12-09T07:18:31Z",
+      "last_seen": "2026-12-09T07:18:31Z"
+    },
+    {
+      "id": "dfe2fd71e98ba183e3ff5e77a15fa411e23391d3",
+      "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+      "date": "2026-12-08T22:35:06Z",
+      "description": "December's release included patches for two zero-days under active exploitation and a critical .Net flaw dubbed \"NemesIIS.\"",
+      "source": "darkreading.com",
+      "first_seen": "2026-12-09T07:18:31Z",
+      "last_seen": "2026-12-09T07:18:31Z"
+    },
     {
       "id": "39c6ea4f12566058d7607e4dbace85ebc9e9126d",
       "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
@@ -11,7 +81,7 @@
       "description": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
       "source": "bleepingcomputer.com",
       "first_seen": "2026-12-08T22:45:50Z",
-      "last_seen": "2026-12-08T22:45:50Z"
+      "last_seen": "2026-12-09T07:18:31Z"
     },
     {
       "id": "4673cb14716c355b01126d8f1cec19aebfdf23f3",
@@ -21,7 +91,7 @@
       "description": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
       "source": "bleepingcomputer.com",
       "first_seen": "2026-12-08T22:45:50Z",
-      "last_seen": "2026-12-08T22:45:50Z"
+      "last_seen": "2026-12-09T07:18:31Z"
     },
     {
       "id": "07e79b05bb9a8c6b0ab4992153c83e82ddafbb78",
@@ -31,7 +101,7 @@
       "description": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
       "source": "darkreading.com",
       "first_seen": "2026-12-08T22:45:50Z",
-      "last_seen": "2026-12-08T22:45:50Z"
+      "last_seen": "2026-12-09T07:18:31Z"
     },
     {
       "id": "b3b64c84584750016f0be5ac0ed7b8c3814191df",
@@ -41,7 +111,7 @@
       "description": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.",
       "source": "darkreading.com",
       "first_seen": "2026-12-08T22:45:50Z",
-      "last_seen": "2026-12-08T22:45:50Z"
+      "last_seen": "2026-12-09T07:18:31Z"
     },
     {
       "id": "8be218403f4f46b2deeea5b798d77e8fc06badb6",
@@ -51,7 +121,7 @@
       "description": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
       "source": "bleepingcomputer.com",
       "first_seen": "2026-12-08T22:45:50Z",
-      "last_seen": "2026-12-08T22:45:50Z"
+      "last_seen": "2026-12-09T07:18:31Z"
     },
     {
       "id": "d86e4b3c9e31e2ba6f9dd50d519d9f32f90bfe20",
@@ -61,7 +131,7 @@
       "description": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
       "source": "bleepingcomputer.com",
       "first_seen": "2026-12-08T22:45:50Z",
-      "last_seen": "2026-12-08T22:45:50Z"
+      "last_seen": "2026-12-09T07:18:31Z"
     },
     {
       "id": "180ed682b48a738e0e5b603dff50ebc33b2f9ba1",
@@ -81,7 +151,7 @@
       "description": "Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed. The post Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day appeared first on SecurityWeek.",
       "source": "securityweek.com",
       "first_seen": "2026-12-08T22:45:50Z",
-      "last_seen": "2026-12-08T22:45:50Z"
+      "last_seen": "2026-12-09T07:18:31Z"
     },
     {
       "id": "e106838a94250964a71a786c0cba9e9a19d166d2",
@@ -91,7 +161,7 @@
       "description": "Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.",
       "source": "darkreading.com",
       "first_seen": "2026-12-08T22:45:50Z",
-      "last_seen": "2026-12-08T22:45:50Z"
+      "last_seen": "2026-12-09T07:18:31Z"
     },
     {
       "id": "351183cd7143a75830fcbf64c24da5ef6bb192be",
@@ -101,7 +171,7 @@
       "description": "Microsoft’s December 2026 Patch Tuesday addresses 1,326 vulnerabilities, including two zero-days that were publicly disclosed before the updates became available. The December 8 release covers Windows, Office, Exchange Server, SQL Server, Azure products, and developer tools. Microsoft’s Security Update marks both zero-days as Important and lists no detected exploitation for either. Both require…",
       "source": "cybersecuritynews.com",
       "first_seen": "2026-12-08T22:45:50Z",
-      "last_seen": "2026-12-08T22:45:50Z"
+      "last_seen": "2026-12-09T07:18:31Z"
     },
     {
       "id": "43e6bc4dbf99df34bd4402a487ee17155fecf5aa",
@@ -111,7 +181,7 @@
       "description": "Anthropic expanded its Claude AI safeguards on December 8 to stop users from developing new or improved attacks on widely used cryptography, including the technology that protects online banking and email. The company said its Usage Policy would also prohibit using Claude to solve the mathematical problems those protections rely on. The announcement describes a […] The post Anthropic Restricts…",
       "source": "cybersecuritynews.com",
       "first_seen": "2026-12-08T22:45:50Z",
-      "last_seen": "2026-12-08T22:45:50Z"
+      "last_seen": "2026-12-09T07:18:31Z"
     },
     {
       "id": "2a3e77d1970eab8877328a497cd5032955c93dd7",
@@ -131,7 +201,7 @@
       "description": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a 'backup skill' at /index.md, a",
       "source": "thehackernews.com",
       "first_seen": "2026-12-08T22:45:50Z",
-      "last_seen": "2026-12-08T22:45:50Z"
+      "last_seen": "2026-12-09T07:18:31Z"
     },
     {
       "id": "c3749a45fd65cabbaaae1c0c8dbecd50c44d030e",
@@ -161,7 +231,7 @@
       "description": "The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure. The post Kora Security Emerges From Stealth Mode With $20 Million in Funding appeared first on SecurityWeek.",
       "source": "securityweek.com",
       "first_seen": "2026-12-08T22:45:50Z",
-      "last_seen": "2026-12-08T22:45:50Z"
+      "last_seen": "2026-12-09T07:18:31Z"
     },
     {
       "id": "b303d9e43bc369a57af2fe10482d693208b95c80",
@@ -171,7 +241,7 @@
       "description": "As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security. The post Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity appeared first on SecurityWeek.",
       "source": "securityweek.com",
       "first_seen": "2026-12-08T22:45:50Z",
-      "last_seen": "2026-12-08T22:45:50Z"
+      "last_seen": "2026-12-09T07:18:31Z"
     },
     {
       "id": "dafce8d5b22a3d10634f76b82d6b7a21ff9ad0ca",
@@ -191,7 +261,7 @@
       "description": "The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities. The post SAP Patches Critical Flaws on December 2026 Patch Day appeared first on SecurityWeek.",
       "source": "securityweek.com",
       "first_seen": "2026-12-08T22:45:50Z",
-      "last_seen": "2026-12-08T22:45:50Z"
+      "last_seen": "2026-12-09T07:18:31Z"
     },
     {
       "id": "4223d5b9184aaa3177083f0b64cdfca9635c0f0d",
@@ -201,7 +271,7 @@
       "description": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not impacted. Last week, Fortra said it took immediate precautionary measures,",
       "source": "thehackernews.com",
       "first_seen": "2026-12-08T22:45:50Z",
-      "last_seen": "2026-12-08T22:45:50Z"
+      "last_seen": "2026-12-09T07:18:31Z"
     },
     {
       "id": "a91aa6e656c2b350890cc0fce6bc75f43a3778df",
@@ -211,7 +281,7 @@
       "description": "Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on SecurityWeek.",
       "source": "securityweek.com",
       "first_seen": "2026-12-08T22:45:50Z",
-      "last_seen": "2026-12-08T22:45:50Z"
+      "last_seen": "2026-12-09T07:18:31Z"
     },
     {
       "id": "ede0b952486ea2f6ed80b342b13a62221a4ec250",
@@ -221,7 +291,7 @@
       "description": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for suspicious activity as a precaution. Its Australian parent company, Megaport, halted trading in its",
       "source": "thehackernews.com",
       "first_seen": "2026-12-08T22:45:50Z",
-      "last_seen": "2026-12-08T22:45:50Z"
+      "last_seen": "2026-12-09T07:18:31Z"
     },
     {
       "id": "6b0446658bb9f23577f74ed85735610e3f27aad1",
@@ -231,7 +301,7 @@
       "description": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your web app exposes. Start your 30-day free trial → The systems in these attacks were familiar:",
       "source": "thehackernews.com",
       "first_seen": "2026-12-08T22:45:50Z",
-      "last_seen": "2026-12-08T22:45:50Z"
+      "last_seen": "2026-12-09T07:18:31Z"
     },
     {
       "id": "47cfe39c16bd1db6711a34bb64d8bd239eeee06f",
@@ -761,7 +831,7 @@
       "description": "A CVSS score 7.5 AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N severity vulnerability discovered by 'NDIx' was reported to the affected vendor on: 2026-12-07, 0 days ago. The vendor is given until 2027-04-06 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com",
       "first_seen": "2026-12-08T00:09:44Z",
-      "last_seen": "2026-12-08T22:45:50Z"
+      "last_seen": "2026-12-09T07:18:31Z"
     },
     {
       "id": "2a9ce64ef4bd4c7e60d70024aa8236ec839e87d8",
@@ -771,7 +841,7 @@
       "description": "A CVSS score 7.5 AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Do Hai Dang (@d4ngvn)' was reported to the affected vendor on: 2026-12-07, 0 days ago. The vendor is given until 2027-04-06 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com",
       "first_seen": "2026-12-08T00:09:44Z",
-      "last_seen": "2026-12-08T22:45:50Z"
+      "last_seen": "2026-12-09T07:18:31Z"
     },
     {
       "id": "7b3b5cdb0891baad6820006cf56a6d5fddcb7a3b",
@@ -781,7 +851,7 @@
       "description": "A CVSS score 5.5 AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H severity vulnerability discovered by 'Nitesh Surana (niteshsurana.com) of TrendAI Research' was reported to the affected vendor on: 2026-12-07, 1 days ago. The vendor is given until 2027-04-06 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com",
       "first_seen": "2026-12-08T11:27:58Z",
-      "last_seen": "2026-12-08T22:45:50Z"
+      "last_seen": "2026-12-09T07:18:31Z"
     },
     {
       "id": "25779ecf761bb885ce67655becb3f446382f3bb6",
@@ -1351,7 +1421,7 @@
       "description": "A CVSS score 8.1 AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Yves Bieri (@yves_bieri) of Xint (@xint_official)' was reported to the affected vendor on: 2026-12-04, 0 days ago. The vendor is given until 2027-04-03 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com",
       "first_seen": "2026-12-04T22:52:27Z",
-      "last_seen": "2026-12-08T22:45:50Z"
+      "last_seen": "2026-12-09T07:18:31Z"
     },
     {
       "id": "fdfd5fc6566e6ddab394f26706a843e3a24fd5e8",
@@ -1361,7 +1431,7 @@
       "description": "A CVSS score 5.4 AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L severity vulnerability discovered by 'fb31f50d9f833893b4d6032401f448568f3861e3897b5c7fceaac96fe3bb4859' was reported to the affected vendor on: 2026-12-04, 0 days ago. The vendor is given until 2027-04-03 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com",
       "first_seen": "2026-12-04T22:52:27Z",
-      "last_seen": "2026-12-08T22:45:50Z"
+      "last_seen": "2026-12-09T07:18:31Z"
     },
     {
       "id": "77d2bf909e174a113a6caa04dcbbd864dbb9b5f4",
@@ -30434,36 +30504,6 @@
       "last_seen": "2026-09-10T12:27:27Z"
     },
     {
-      "id": "ae8dc8ddbb763d4fa1ff40825d6072bee11238f2",
-      "title": "EU Cyber Resilience Act to Enforce New Reporting Requirements",
-      "link": "https://www.darkreading.com/cybersecurity-operations/eu-cyber-resilience-act-reporting-requirements",
-      "date": "2026-09-10T07:00:00Z",
-      "description": "Starting Friday, businesses operating in the EU will have just 24 hours to notify the government any time they discover serious product security incidents.",
-      "source": "darkreading.com",
-      "first_seen": "2026-09-10T07:01:14Z",
-      "last_seen": "2026-09-11T14:40:45Z"
-    },
-    {
-      "id": "7b294ac00913f9263226ebea74e7e58b430a958f",
-      "title": "Trezor warns users of email provider breach, phishing attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/trezor-warns-users-of-email-provider-breach-phishing-attacks/",
-      "date": "2026-09-10T06:56:33Z",
-      "description": "Trezor warned customers on Wednesday that threat actors who breached its third-party email provider are targeting them in phishing attacks. [...]",
-      "source": "bleepingcomputer.com",
-      "first_seen": "2026-09-10T07:01:14Z",
-      "last_seen": "2026-09-10T12:27:27Z"
-    },
-    {
-      "id": "1a949c8352122ee6a69fbf0b050a2b950588366c",
-      "title": "Fortinet Code Execution Flaw Exploited in PivotC2 RAT Attacks",
-      "link": "https://www.securityweek.com/fortinet-code-execution-flaw-exploited-in-pivotc2-rat-attacks/",
-      "date": "2026-09-10T06:33:36Z",
-      "description": "The high-severity, unauthenticated vulnerability tracked as CVE-2025-25249 was patched in January 2026. The post Fortinet Code Execution Flaw Exploited in PivotC2 RAT Attacks appeared first on SecurityWeek.",
-      "source": "securityweek.com",
-      "first_seen": "2026-09-10T07:01:14Z",
-      "last_seen": "2026-09-10T07:01:14Z"
-    },
-    {
       "id": "4f559ad02cdaa9c50f1f39982b349bce808e3b7c",
       "title": "ZDI-CAN-32195: libwebsockets",
       "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
@@ -30524,86 +30564,6 @@
       "last_seen": "2026-09-11T17:58:55Z"
     },
     {
-      "id": "ebddae999f9abb74ce8c30ad6a87ab2bea157a24",
-      "title": "Cisco confirms CVE-2026-20079 Secure FMC flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/cisco-confirms-cve-2026-20079-secure-fmc-flaw-exploited-in-attacks/",
-      "date": "2026-09-09T21:40:44Z",
-      "description": "Cisco has confirmed that a maximum-severity authentication bypass vulnerability tracked as CVE-2026-20079 in its Secure Firewall Management Center (FMC) software is being actively exploited in attacks. [...]",
-      "source": "bleepingcomputer.com",
-      "first_seen": "2026-09-09T23:39:08Z",
-      "last_seen": "2026-09-10T12:27:27Z"
-    },
-    {
-      "id": "918da3552af44f694f1d1720c6f0c30700890f74",
-      "title": "AdaptHealth confirms 4.1 million people exposed in July cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/adapthealth-confirms-41-million-people-exposed-in-july-cyberattack/",
-      "date": "2026-09-09T21:30:36Z",
-      "description": "Healthcare company AdaptHealth has confirmed that data of 4.1 million people was exposed in a cyberattack discovered in July that was attributed to the ShinyHunters threat group. [...]",
-      "source": "bleepingcomputer.com",
-      "first_seen": "2026-09-09T23:39:08Z",
-      "last_seen": "2026-09-10T07:01:14Z"
-    },
-    {
-      "id": "8e76e4eaf9f921933d5591bf3d9c26780ca8b249",
-      "title": "Mythos Vulnerability Firehose Hits a Human Bottleneck",
-      "link": "https://www.darkreading.com/application-security/mythos-vulnerability-firehose-hits-human-bottleneck",
-      "date": "2026-09-09T21:19:55Z",
-      "description": "An analysis of Project Glasswing findings shows only a fraction of the bugs it has discovered have reached disclosure, and an even smaller number have been fixed.",
-      "source": "darkreading.com",
-      "first_seen": "2026-09-09T23:39:08Z",
-      "last_seen": "2026-09-11T14:40:45Z"
-    },
-    {
-      "id": "118230e6e41a62f604230e9659b863e36270a23f",
-      "title": "ZDI-CAN-32294: Next.js",
-      "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
-      "date": "2026-09-09T05:00:00Z",
-      "description": "A CVSS score 5.9 AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N severity vulnerability discovered by 'Anas Almizani (@x6vrn)' was reported to the affected vendor on: 2026-09-09, 0 days ago. The vendor is given until 2027-01-07 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
-      "source": "zerodayinitiative.com",
-      "first_seen": "2026-09-09T23:39:08Z",
-      "last_seen": "2026-09-10T16:44:26Z"
-    },
-    {
-      "id": "ad35145010d3132a17c4a35b5435a6a4e2d8398e",
-      "title": "ZDI-CAN-32892: Autodesk",
-      "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
-      "date": "2026-09-09T05:00:00Z",
-      "description": "A CVSS score 7.8 AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Berat.İ' was reported to the affected vendor on: 2026-09-09, 0 days ago. The vendor is given until 2027-01-07 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
-      "source": "zerodayinitiative.com",
-      "first_seen": "2026-09-09T23:39:08Z",
-      "last_seen": "2026-09-10T16:44:26Z"
-    },
-    {
-      "id": "73b328d1a5226518905227cefb7f685dd431038a",
-      "title": "ZDI-CAN-33584: Cisco",
-      "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
-      "date": "2026-09-09T05:00:00Z",
-      "description": "A CVSS score 5.3 AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N severity vulnerability discovered by 'Connor Kastner (ret2c)' was reported to the affected vendor on: 2026-09-09, 0 days ago. The vendor is given until 2027-01-07 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
-      "source": "zerodayinitiative.com",
-      "first_seen": "2026-09-09T23:39:08Z",
-      "last_seen": "2026-09-10T16:44:26Z"
-    },
-    {
-      "id": "1cbe8bd13faf987d040e0fb3e77158f3c751508c",
-      "title": "ZDI-CAN-33415: Autodesk",
-      "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
-      "date": "2026-09-09T05:00:00Z",
-      "description": "A CVSS score 7.8 AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Berat.İ' was reported to the affected vendor on: 2026-09-09, 0 days ago. The vendor is given until 2027-01-07 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
-      "source": "zerodayinitiative.com",
-      "first_seen": "2026-09-09T23:39:08Z",
-      "last_seen": "2026-09-10T16:44:26Z"
-    },
-    {
-      "id": "f94aa83755b8a06eda12fcd8ab2fc94a164fa377",
-      "title": "ZDI-CAN-33990: Foxit",
-      "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
-      "date": "2026-09-09T05:00:00Z",
-      "description": "A CVSS score 7.8 AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Anonymous' was reported to the affected vendor on: 2026-09-09, 0 days ago. The vendor is given until 2027-01-07 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
-      "source": "zerodayinitiative.com",
-      "first_seen": "2026-09-09T23:39:08Z",
-      "last_seen": "2026-09-10T16:44:26Z"
-    },
-    {
       "id": "664df53292fd50e8b1e7bf61d1267fe95047525f",
       "title": "Student Loan Breach Exposes 2.5M Records",
       "link": "https://threatpost.com/student-loan-breach-exposes-2-5m-records/180492/",
@@ -30611,7 +30571,7 @@
       "description": "2.5 million people were affected, in a breach that could spell more trouble down the line.",
       "source": "threatpost.com",
       "first_seen": "2026-11-06T21:51:30Z",
-      "last_seen": "2026-12-08T22:45:50Z"
+      "last_seen": "2026-12-09T07:18:31Z"
     },
     {
       "id": "4140c7a34b0ba94ad2e6b0cae9f59b0cb9bfffea",
@@ -30621,7 +30581,7 @@
       "description": "Researchers uncover a watering hole attack likely carried out by APT TA423, which attempts to plant the ScanBox JavaScript-based reconnaissance tool.",
       "source": "threatpost.com",
       "first_seen": "2026-11-06T21:51:30Z",
-      "last_seen": "2026-12-08T22:45:50Z"
+      "last_seen": "2026-12-09T07:18:31Z"
     },
     {
       "id": "9359ee40a641a4b565080313045f1d7e7fe6552b",
@@ -30631,7 +30591,7 @@
       "description": "Over 130 companies tangled in sprawling phishing campaign that spoofed a multi-factor authentication system.",
       "source": "threatpost.com",
       "first_seen": "2026-11-06T21:51:30Z",
-      "last_seen": "2026-12-08T22:45:50Z"
+      "last_seen": "2026-12-09T07:18:31Z"
     },
     {
       "id": "b4ccef0737cd4050d65241bf754072030b6b5e6a",
@@ -30641,7 +30601,7 @@
       "description": "Lockbit is by far this summer’s most prolific ransomware group, trailed by two offshoots of the Conti group.",
       "source": "threatpost.com",
       "first_seen": "2026-11-06T21:51:30Z",
-      "last_seen": "2026-12-08T22:45:50Z"
+      "last_seen": "2026-12-09T07:18:31Z"
     },
     {
       "id": "12ee113fc8fce91f6d7fb28deab2b1ad20061ec7",
@@ -30651,7 +30611,7 @@
       "description": "Tens of thousands of cameras have failed to patch a critical, 11-month-old CVE, leaving thousands of organizations exposed.",
       "source": "threatpost.com",
       "first_seen": "2026-11-06T21:51:30Z",
-      "last_seen": "2026-12-08T22:45:50Z"
+      "last_seen": "2026-12-09T07:18:31Z"
     }
   ]
 }
