@@ -1,7 +1,177 @@
 {
   "date": "2026-12-16",
-  "count": 13,
+  "count": 36,
   "items": [
+    {
+      "id": "6e32014b354675bc69fdaec67df76631671d7bf4",
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "date": "2026-12-16T19:26:51Z",
+      "description": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to",
+      "source": "thehackernews.com",
+      "first_seen": "2026-12-16T20:05:20Z",
+      "last_seen": "2026-12-16T20:05:20Z"
+    },
+    {
+      "id": "9e6d9834d8b4d9e3c150d14925401b1611751005",
+      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+      "date": "2026-12-16T19:04:36Z",
+      "description": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+      "source": "bleepingcomputer.com",
+      "first_seen": "2026-12-16T20:05:20Z",
+      "last_seen": "2026-12-16T20:05:20Z"
+    },
+    {
+      "id": "cf7f28c36ec292431dad9eeb536118e385ea2c88",
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "date": "2026-12-16T18:49:03Z",
+      "description": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on. The company said it learned of the attacks in",
+      "source": "thehackernews.com",
+      "first_seen": "2026-12-16T20:05:20Z",
+      "last_seen": "2026-12-16T20:05:20Z"
+    },
+    {
+      "id": "dd524a01516445761976b7e56152635c2a693ac4",
+      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+      "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+      "date": "2026-12-16T18:15:05Z",
+      "description": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+      "source": "bleepingcomputer.com",
+      "first_seen": "2026-12-16T20:05:20Z",
+      "last_seen": "2026-12-16T20:05:20Z"
+    },
+    {
+      "id": "b4bab78a50aa8bb9c4c7f53a4ced9637da4ca860",
+      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "date": "2026-12-16T17:00:55Z",
+      "description": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the",
+      "source": "thehackernews.com",
+      "first_seen": "2026-12-16T20:05:20Z",
+      "last_seen": "2026-12-16T20:05:20Z"
+    },
+    {
+      "id": "197f6ad3bc39097c415fa1fd8aa26c4babd97491",
+      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "date": "2026-12-16T16:56:17Z",
+      "description": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action. The project's own checks have turned up no tampered artifacts",
+      "source": "thehackernews.com",
+      "first_seen": "2026-12-16T20:05:20Z",
+      "last_seen": "2026-12-16T20:05:20Z"
+    },
+    {
+      "id": "dc9df8e67a8304ade6262b179386950f2ddc8df2",
+      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+      "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+      "date": "2026-12-16T16:46:07Z",
+      "description": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+      "source": "bleepingcomputer.com",
+      "first_seen": "2026-12-16T20:05:20Z",
+      "last_seen": "2026-12-16T20:05:20Z"
+    },
+    {
+      "id": "a9010bb51b92ae3265704e6dfda968968c1b4947",
+      "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+      "date": "2026-12-16T15:48:55Z",
+      "description": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
+      "source": "darkreading.com",
+      "first_seen": "2026-12-16T20:05:20Z",
+      "last_seen": "2026-12-16T20:05:20Z"
+    },
+    {
+      "id": "1735753866580143ffcc21a8efa81f5be050c675",
+      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+      "date": "2026-12-16T15:28:51Z",
+      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
+      "source": "bleepingcomputer.com",
+      "first_seen": "2026-12-16T20:05:20Z",
+      "last_seen": "2026-12-16T20:05:20Z"
+    },
+    {
+      "id": "af8d1b060ac556acb4a83d9c49c485548b1895f1",
+      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+      "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+      "date": "2026-12-16T15:16:11Z",
+      "description": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
+      "source": "thehackernews.com",
+      "first_seen": "2026-12-16T20:05:20Z",
+      "last_seen": "2026-12-16T20:05:20Z"
+    },
+    {
+      "id": "00ed79174791013963fb1e18026b0523fce0ddf9",
+      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+      "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+      "date": "2026-12-16T15:00:10Z",
+      "description": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
+      "source": "bleepingcomputer.com",
+      "first_seen": "2026-12-16T20:05:20Z",
+      "last_seen": "2026-12-16T20:05:20Z"
+    },
+    {
+      "id": "9775bfe41dd59375daa3c254d6c2b8f60b5dcefb",
+      "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
+      "link": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
+      "date": "2026-12-16T14:46:24Z",
+      "description": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
+      "source": "darkreading.com",
+      "first_seen": "2026-12-16T20:05:20Z",
+      "last_seen": "2026-12-16T20:05:20Z"
+    },
+    {
+      "id": "97a938d0455d6816b0ccf541b31a5eaf81bf95d0",
+      "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+      "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+      "date": "2026-12-16T14:22:28Z",
+      "description": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek.",
+      "source": "securityweek.com",
+      "first_seen": "2026-12-16T20:05:20Z",
+      "last_seen": "2026-12-16T20:05:20Z"
+    },
+    {
+      "id": "bd50250472d6e458d08f3d437f5e1ccb14b6cfd7",
+      "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
+      "link": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
+      "date": "2026-12-16T13:05:45Z",
+      "description": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on SecurityWeek.",
+      "source": "securityweek.com",
+      "first_seen": "2026-12-16T20:05:20Z",
+      "last_seen": "2026-12-16T20:05:20Z"
+    },
+    {
+      "id": "d8555103d6ea10ed9be1b681063247ec233a16c7",
+      "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+      "link": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
+      "date": "2026-12-16T13:00:23Z",
+      "description": "The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on SecurityWeek.",
+      "source": "securityweek.com",
+      "first_seen": "2026-12-16T20:05:20Z",
+      "last_seen": "2026-12-16T20:05:20Z"
+    },
+    {
+      "id": "1dab3c49c76cd014c6005e44a982a9e08e733456",
+      "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+      "link": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
+      "date": "2026-12-16T12:30:20Z",
+      "description": "Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details. The post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek.",
+      "source": "securityweek.com",
+      "first_seen": "2026-12-16T20:05:20Z",
+      "last_seen": "2026-12-16T20:05:20Z"
+    },
+    {
+      "id": "0e8bd5fc2cef8a0b0253028380e46887cb2b52c4",
+      "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+      "link": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+      "date": "2026-12-16T11:31:30Z",
+      "description": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents appeared first on SecurityWeek.",
+      "source": "securityweek.com",
+      "first_seen": "2026-12-16T20:05:20Z",
+      "last_seen": "2026-12-16T20:05:20Z"
+    },
     {
       "id": "80b2375043f1aa545f09728014d5adf44fd492ac",
       "title": "Allstate blames service disruptions on AI-driven cyberattacks",
@@ -73,6 +243,56 @@
       "last_seen": "2026-12-16T10:00:58Z"
     },
     {
+      "id": "4bd5f770650724123ee905e57337a196d68efde1",
+      "title": "ZDI-CAN-37346: BlueZ",
+      "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
+      "date": "2026-12-16T06:00:00Z",
+      "description": "A CVSS score 4.3 AV:A/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N severity vulnerability discovered by 'Sechack' was reported to the affected vendor on: 2026-12-16, 0 days ago. The vendor is given until 2027-04-15 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "source": "zerodayinitiative.com",
+      "first_seen": "2026-12-16T20:05:20Z",
+      "last_seen": "2026-12-16T20:05:20Z"
+    },
+    {
+      "id": "4f9b78ff675d42e616913c745adf3ceaba85867f",
+      "title": "ZDI-CAN-37103: BlueZ",
+      "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
+      "date": "2026-12-16T06:00:00Z",
+      "description": "A CVSS score 4.6 AV:A/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:L severity vulnerability discovered by 'Sechack' was reported to the affected vendor on: 2026-12-16, 0 days ago. The vendor is given until 2027-04-15 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "source": "zerodayinitiative.com",
+      "first_seen": "2026-12-16T20:05:20Z",
+      "last_seen": "2026-12-16T20:05:20Z"
+    },
+    {
+      "id": "6f1c8bf5e91e1624c26655194baa26b9e98e65ca",
+      "title": "ZDI-CAN-37113: BlueZ",
+      "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
+      "date": "2026-12-16T06:00:00Z",
+      "description": "A CVSS score 8.0 AV:A/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Sechack' was reported to the affected vendor on: 2026-12-16, 0 days ago. The vendor is given until 2027-04-15 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "source": "zerodayinitiative.com",
+      "first_seen": "2026-12-16T20:05:20Z",
+      "last_seen": "2026-12-16T20:05:20Z"
+    },
+    {
+      "id": "42f2026307bb8c51cea23ce6c2d91c7002ddefb9",
+      "title": "ZDI-CAN-37156: BlueZ",
+      "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
+      "date": "2026-12-16T06:00:00Z",
+      "description": "A CVSS score 8.0 AV:A/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Sechack' was reported to the affected vendor on: 2026-12-16, 0 days ago. The vendor is given until 2027-04-15 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "source": "zerodayinitiative.com",
+      "first_seen": "2026-12-16T20:05:20Z",
+      "last_seen": "2026-12-16T20:05:20Z"
+    },
+    {
+      "id": "0794f5d35314024431555b074f3b460d2e990ea7",
+      "title": "ZDI-CAN-36695: OpenPrinting",
+      "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
+      "date": "2026-12-16T06:00:00Z",
+      "description": "A CVSS score 4.7 AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N severity vulnerability discovered by 'Cheng Liang' was reported to the affected vendor on: 2026-12-16, 0 days ago. The vendor is given until 2027-04-15 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "source": "zerodayinitiative.com",
+      "first_seen": "2026-12-16T20:05:20Z",
+      "last_seen": "2026-12-16T20:05:20Z"
+    },
+    {
       "id": "39c94ba1ddcd0af9202e435b2f1da136874f8117",
       "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
       "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
@@ -90,7 +310,17 @@
       "description": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
       "source": "darkreading.com",
       "first_seen": "2026-12-16T10:00:58Z",
-      "last_seen": "2026-12-16T10:00:58Z"
+      "last_seen": "2026-12-16T20:05:20Z"
+    },
+    {
+      "id": "f6a2e6e237f4544a0331780ed49df171f0859e66",
+      "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
+      "link": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
+      "date": "2026-12-15T22:23:42Z",
+      "description": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration roadmap to accelerate work on identity, digital signatures, and public/private keys.",
+      "source": "darkreading.com",
+      "first_seen": "2026-12-16T20:05:20Z",
+      "last_seen": "2026-12-16T20:05:20Z"
     },
     {
       "id": "1045db22886350194659250e5ae33d5ffb303cf5",
@@ -100,7 +330,7 @@
       "description": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
       "source": "darkreading.com",
       "first_seen": "2026-12-16T10:00:58Z",
-      "last_seen": "2026-12-16T10:00:58Z"
+      "last_seen": "2026-12-16T20:05:20Z"
     },
     {
       "id": "1dc2345a0558705d0f6c67face11e45dda261f9a",
