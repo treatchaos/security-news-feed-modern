@@ -1,7 +1,35 @@
 {
-  "last_updated": "2026-12-17T01:39:33Z",
-  "count": 35,
+  "last_updated": "2026-12-17T07:54:24Z",
+  "count": 30,
   "items": [
+    {
+      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+      "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+      "date": "2026-12-17T07:14:15Z",
+      "description": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached",
+      "source": "thehackernews.com"
+    },
+    {
+      "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+      "date": "2026-12-17T06:00:00Z",
+      "description": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
+      "source": "darkreading.com"
+    },
+    {
+      "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+      "link": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+      "date": "2026-12-17T05:31:30Z",
+      "description": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek.",
+      "source": "securityweek.com"
+    },
+    {
+      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+      "date": "2026-12-17T05:16:22Z",
+      "description": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator. Patches for the vulnerability",
+      "source": "thehackernews.com"
+    },
     {
       "title": "US Justice Department confirms cyberattack amid AI hacking wave",
       "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
@@ -66,24 +94,10 @@
       "source": "thehackernews.com"
     },
     {
-      "title": "5.9 Million Sandbox Analyses Reveal 5 Threat Trends SOCs Cannot Ignore in 2027",
-      "link": "https://cybersecuritynews.com/5-9-million-sandbox-analyses-reveal-5-threat-trends-socs-cannot-ignore-in-2027/",
-      "date": "2026-12-16T17:40:24Z",
-      "description": "A phishing kit that ranked eighth in 2026 became one of the two most frequently detected by Q4. Malware loaders overtook infostealers, while ransom-related detections in the technology sector jumped nearly 79% in a single month. For SOC teams entering 2027, these shifts raise an important question. How well do existing defenses reflect the threats […] The post 5.9 Million Sandbox Analyses Reveal…",
-      "source": "cybersecuritynews.com"
-    },
-    {
       "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
       "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
       "date": "2026-12-16T17:00:55Z",
       "description": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the",
-      "source": "thehackernews.com"
-    },
-    {
-      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-      "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-      "date": "2026-12-16T16:56:17Z",
-      "description": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action. The project's own checks have turned up no tampered artifacts",
       "source": "thehackernews.com"
     },
     {
@@ -92,20 +106,6 @@
       "date": "2026-12-16T15:48:55Z",
       "description": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
       "source": "darkreading.com"
-    },
-    {
-      "title": "Coruna and DarkSword iOS Exploit Kits Served From Major Brand Landing Pages via Hijacked Optimizely Script, ADEX Finds",
-      "link": "https://cybersecuritynews.com/coruna-and-darksword-ios-exploit-kits-served-from-major-brand-landing-pages-via-hijacked-optimizely-script-adex-finds/",
-      "date": "2026-12-16T15:16:53Z",
-      "description": "Two major brands’ advertising landing pages were serving iOS exploit code to visitors through a compromised third-party A/B testing script, anti-fraud platform ADEX disclosed on December 16. The pages, belonging to an international fashion retailer and a European consumer brand, could load code built to compromise vulnerable iPhones the moment they opened, with no tap, […] The post Coruna and…",
-      "source": "cybersecuritynews.com"
-    },
-    {
-      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-      "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-      "date": "2026-12-16T15:16:11Z",
-      "description": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
-      "source": "thehackernews.com"
     },
     {
       "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
@@ -120,27 +120,6 @@
       "date": "2026-12-16T14:22:28Z",
       "description": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek.",
       "source": "securityweek.com"
-    },
-    {
-      "title": "Hackers Target Russian Arms Makers and Soldiers With Android Spyware and GPS-Tracking Website",
-      "link": "https://cybersecuritynews.com/hackers-target-russian-arms-makers/",
-      "date": "2026-12-16T13:45:55Z",
-      "description": "An espionage group known as Telemancon has targeted Russian defense suppliers with a Windows backdoor while running Android spyware and a website that posed as a volunteer aid hub for Russian soldiers. The campaign used real military procurement records as bait. A later version of the aid site profiled visitors’ devices and asked their browsers […] The post Hackers Target Russian Arms Makers and…",
-      "source": "cybersecuritynews.com"
-    },
-    {
-      "title": "Researchers Bypass Security Guardrails in 20 Major-Brand AI Chatbots Using Simple Prompts",
-      "link": "https://cybersecuritynews.com/security-guardrails/",
-      "date": "2026-12-16T13:21:51Z",
-      "description": "Researchers bypassed conversational security guardrails in about 20 public-facing AI chatbots operated by major brands, prompting each tested system to stray from its intended role at least once. The seven-day study found that some bots would answer questions they had previously refused, while others revealed internal instructions that were not meant for customers. The findings […] The post…",
-      "source": "cybersecuritynews.com"
-    },
-    {
-      "title": "Vendict Closes 2026 With Gartner and IDC MarketScape Recognition and Expanded AI for Third-Party Risk",
-      "link": "https://cybersecuritynews.com/vendict-closes-2026-with-gartner-and-idc-marketscape-recognition-and-expanded-ai-for-third-party-risk/",
-      "date": "2026-12-16T13:17:47Z",
-      "description": "NEW YORK CITY, NY, December 16th, 2026, CyberNewswire Vendict expanded its AI-driven evidence analysis and launched trust center and SaaS configuration monitoring for enterprise TPRM teams Vendict, a third-party risk management (TPRM) company, closes 2026 after being recognized in the 2026 Gartner Coolest Vendor Innovations for Assurance: GRC and TPRM report and named a Vendor […] The post…",
-      "source": "cybersecuritynews.com"
     },
     {
       "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
@@ -164,53 +143,39 @@
       "source": "securityweek.com"
     },
     {
-      "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
-      "link": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
-      "date": "2026-12-16T11:31:30Z",
-      "description": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents appeared first on SecurityWeek.",
-      "source": "securityweek.com"
-    },
-    {
       "title": "ZDI-CAN-37346: BlueZ",
       "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
       "date": "2026-12-16T06:00:00Z",
-      "description": "A CVSS score 4.3 AV:A/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N severity vulnerability discovered by 'Sechack' was reported to the affected vendor on: 2026-12-16, 0 days ago. The vendor is given until 2027-04-15 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "description": "A CVSS score 4.3 AV:A/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N severity vulnerability discovered by 'Sechack' was reported to the affected vendor on: 2026-12-16, 1 days ago. The vendor is given until 2027-04-15 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com"
     },
     {
       "title": "ZDI-CAN-37103: BlueZ",
       "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
       "date": "2026-12-16T06:00:00Z",
-      "description": "A CVSS score 4.6 AV:A/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:L severity vulnerability discovered by 'Sechack' was reported to the affected vendor on: 2026-12-16, 0 days ago. The vendor is given until 2027-04-15 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "description": "A CVSS score 4.6 AV:A/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:L severity vulnerability discovered by 'Sechack' was reported to the affected vendor on: 2026-12-16, 1 days ago. The vendor is given until 2027-04-15 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com"
     },
     {
       "title": "ZDI-CAN-37113: BlueZ",
       "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
       "date": "2026-12-16T06:00:00Z",
-      "description": "A CVSS score 8.0 AV:A/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Sechack' was reported to the affected vendor on: 2026-12-16, 0 days ago. The vendor is given until 2027-04-15 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "description": "A CVSS score 8.0 AV:A/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Sechack' was reported to the affected vendor on: 2026-12-16, 1 days ago. The vendor is given until 2027-04-15 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com"
     },
     {
       "title": "ZDI-CAN-37156: BlueZ",
       "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
       "date": "2026-12-16T06:00:00Z",
-      "description": "A CVSS score 8.0 AV:A/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Sechack' was reported to the affected vendor on: 2026-12-16, 0 days ago. The vendor is given until 2027-04-15 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "description": "A CVSS score 8.0 AV:A/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Sechack' was reported to the affected vendor on: 2026-12-16, 1 days ago. The vendor is given until 2027-04-15 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com"
     },
     {
       "title": "ZDI-CAN-36695: OpenPrinting",
       "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
       "date": "2026-12-16T06:00:00Z",
-      "description": "A CVSS score 4.7 AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N severity vulnerability discovered by 'Cheng Liang' was reported to the affected vendor on: 2026-12-16, 0 days ago. The vendor is given until 2027-04-15 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "description": "A CVSS score 4.7 AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N severity vulnerability discovered by 'Cheng Liang' was reported to the affected vendor on: 2026-12-16, 1 days ago. The vendor is given until 2027-04-15 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com"
-    },
-    {
-      "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
-      "date": "2026-12-16T01:00:00Z",
-      "description": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
-      "source": "darkreading.com"
     },
     {
       "title": "Student Loan Breach Exposes 2.5M Records",
