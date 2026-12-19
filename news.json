@@ -1,7 +1,28 @@
 {
-  "last_updated": "2026-12-19T04:00:22Z",
-  "count": 30,
+  "last_updated": "2026-12-19T09:54:08Z",
+  "count": 35,
   "items": [
+    {
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "date": "2026-12-19T07:23:54Z",
+      "description": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the",
+      "source": "thehackernews.com"
+    },
+    {
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "date": "2026-12-19T06:57:04Z",
+      "description": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said. The company has described Interests as",
+      "source": "thehackernews.com"
+    },
+    {
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "date": "2026-12-19T06:49:06Z",
+      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux",
+      "source": "thehackernews.com"
+    },
     {
       "title": "Microsoft’s Own Security Scan Triggered Major Azure Outage Across Multiple Regions",
       "link": "https://cybersecuritynews.com/microsoft-scan-triggered-azure-outage/",
@@ -143,13 +164,6 @@
       "source": "securityweek.com"
     },
     {
-      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-      "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-      "date": "2026-12-18T12:02:23Z",
-      "description": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those",
-      "source": "thehackernews.com"
-    },
-    {
       "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
       "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
       "date": "2026-12-18T11:41:57Z",
@@ -157,18 +171,39 @@
       "source": "securityweek.com"
     },
     {
-      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-      "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-      "date": "2026-12-18T11:37:38Z",
-      "description": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026. \"The July and December infrastructure point to the",
-      "source": "thehackernews.com"
+      "title": "ZDI-CAN-37220: FreeBSD",
+      "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
+      "date": "2026-12-18T06:00:00Z",
+      "description": "A CVSS score 8.2 AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H severity vulnerability discovered by 'MICHAEL RANDRIANANTENAINA [https://elkamika.blogspot.com/]' was reported to the affected vendor on: 2026-12-18, 1 days ago. The vendor is given until 2027-04-17 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "source": "zerodayinitiative.com"
     },
     {
-      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-      "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-      "date": "2026-12-18T11:25:19Z",
-      "description": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And",
-      "source": "thehackernews.com"
+      "title": "ZDI-CAN-37281: X.Org",
+      "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
+      "date": "2026-12-18T06:00:00Z",
+      "description": "A CVSS score 7.0 AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Anonymous' was reported to the affected vendor on: 2026-12-18, 1 days ago. The vendor is given until 2027-04-17 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "source": "zerodayinitiative.com"
+    },
+    {
+      "title": "ZDI-CAN-37283: X.Org",
+      "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
+      "date": "2026-12-18T06:00:00Z",
+      "description": "A CVSS score 7.0 AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Anonymous' was reported to the affected vendor on: 2026-12-18, 1 days ago. The vendor is given until 2027-04-17 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "source": "zerodayinitiative.com"
+    },
+    {
+      "title": "ZDI-CAN-38185: X.Org",
+      "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
+      "date": "2026-12-18T06:00:00Z",
+      "description": "A CVSS score 6.3 AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:H severity vulnerability discovered by 'Anonymous' was reported to the affected vendor on: 2026-12-18, 1 days ago. The vendor is given until 2027-04-17 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "source": "zerodayinitiative.com"
+    },
+    {
+      "title": "ZDI-CAN-37532: X.Org",
+      "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
+      "date": "2026-12-18T06:00:00Z",
+      "description": "A CVSS score 7.0 AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Sechack' was reported to the affected vendor on: 2026-12-18, 1 days ago. The vendor is given until 2027-04-17 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "source": "zerodayinitiative.com"
     },
     {
       "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
