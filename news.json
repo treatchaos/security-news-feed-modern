@@ -1,7 +1,63 @@
 {
-  "last_updated": "2026-12-21T23:21:07Z",
+  "last_updated": "2026-12-22T04:46:59Z",
   "count": 35,
   "items": [
+    {
+      "title": "Apple Confirms iPhone Zero-Day Has Been Exploited in Targeted Spyware Attacks",
+      "link": "https://cybersecuritynews.com/iphone-zero-day/",
+      "date": "2026-12-22T04:06:51Z",
+      "description": "Apple released iOS 27.3.1 and iPadOS 27.3.1 on December 21, 2026, to fix three security vulnerabilities. One of them, an iPhone zero-day in Apple’s MobileBackup component, may have been used against specific individuals running versions of iOS before 27.3. In its security advisory, Apple said it was aware of a report of an “extremely sophisticated […] The post Apple Confirms iPhone Zero-Day Has…",
+      "source": "cybersecuritynews.com"
+    },
+    {
+      "title": "OpenAI’s GPT-6.2 Cyber Discovers Flaws That Could Give Hackers Root Access to Routers and Firewalls",
+      "link": "https://cybersecuritynews.com/gpt-6-2-cyber-uncover-vulnerabilities/",
+      "date": "2026-12-22T03:30:47Z",
+      "description": "OpenAI says its GPT-6.2 Cyber model found vulnerabilities that could let attackers take full control of a popular Wi-Fi router and run commands with the highest level of access on enterprise firewalls. In its December 21 announcement, the company said the firewall vulnerabilities did not require login credentials. The findings came from internal research. OpenAI […] The post OpenAI’s GPT-6.2…",
+      "source": "cybersecuritynews.com"
+    },
+    {
+      "title": "GitHub Warns Thousands of Security Flaws Could Go Unnoticed as Vulnerability Reports Surge",
+      "link": "https://cybersecuritynews.com/github-warns-thousands-of-flaws-unnoticed/",
+      "date": "2026-12-22T03:11:34Z",
+      "description": "GitHub has warned that important open-source security flaws could go unnoticed as private vulnerability reports arrive faster than project maintainers can review them. Researchers submitted 85,520 reports from January through August 2026, 8.4 times the 10,147 filed in all of 2025. By the end of August, 40,440 reports were awaiting a decision, up from 6,256 […] The post GitHub Warns Thousands of…",
+      "source": "cybersecuritynews.com"
+    },
+    {
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "date": "2026-12-22T02:39:40Z",
+      "description": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting",
+      "source": "thehackernews.com"
+    },
+    {
+      "title": "Ivanti Suspends Cloud ITSM After ARTEX-Powered Hackers Use Stolen Credentials to Access Microsoft 365",
+      "link": "https://cybersecuritynews.com/ivanti-cloud-itsm-security-incident/",
+      "date": "2026-12-22T02:34:56Z",
+      "description": "Ivanti suspended all of its cloud-hosted IT Service Management (ITSM) environments on December 21, 2026, after suspicious activity appeared in multiple environments and stolen credentials were used against some customers. Microsoft Threat Intelligence linked the follow-on activity to Storm-3429, reporting that attackers used credentials tied to Ivanti integrations to access Microsoft 365, search…",
+      "source": "cybersecuritynews.com"
+    },
+    {
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "date": "2026-12-22T02:28:11Z",
+      "description": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. \"The activity involved unauthorized access and use of application credentials used to access",
+      "source": "thehackernews.com"
+    },
+    {
+      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+      "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "date": "2026-12-22T02:26:28Z",
+      "description": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert. \"We are treating this matter as a high priority and are working",
+      "source": "thehackernews.com"
+    },
+    {
+      "title": "Reflectiz Finds Payment Card Skimmer Hidden in ArrowPOS Code, Exposing 290 Restaurant Ordering Pages",
+      "link": "https://cybersecuritynews.com/reflectiz-finds-payment-card-skimmer-hidden-in-arrowpos-code-exposing-290-restaurant-ordering-pages/",
+      "date": "2026-12-22T01:31:25Z",
+      "description": "Ramat Gan, Israel, December 21st, 2026, CyberNewswire Likely the same operator behind the UserWay widget incident, Reflectiz assesses Reflectiz, the Agentic Offensive Security Platform for Websites, today disclosed an active supply chain attack on ArrowPOS, an online ordering vendor for restaurant brands. Attackers added a single 196-byte line to a shared JavaScript file. On cart […] The post…",
+      "source": "cybersecuritynews.com"
+    },
     {
       "title": "Yazio data breach exposes personal data of 26.5 million users",
       "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
@@ -52,46 +108,11 @@
       "source": "thehackernews.com"
     },
     {
-      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-      "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-      "date": "2026-12-21T18:09:44Z",
-      "description": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves incoming attachments, chains several other weaknesses, and Google has changed Google Messages in more recent versions to break",
-      "source": "thehackernews.com"
-    },
-    {
-      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-      "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-      "date": "2026-12-21T17:56:57Z",
-      "description": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Winos 4.0), a remote access trojan (RAT) with broader information gathering capabilities. The",
-      "source": "thehackernews.com"
-    },
-    {
-      "title": "Ivanti Suspends Cloud IT Service Management After Security Incident",
-      "link": "https://cybersecuritynews.com/ivanti-suspends-cloud-it-service/",
-      "date": "2026-12-21T17:06:00Z",
-      "description": "Ivanti suspended its cloud IT Service Management (ITSM) service on December 21, 2026, to contain a security incident. The company disclosed the shutdown at 03:22 UTC on its cloud status page and repeated the containment notice throughout the day. The public updates did not provide a restoration time or say whether anyone accessed customer data. […] The post Ivanti Suspends Cloud IT Service…",
-      "source": "cybersecuritynews.com"
-    },
-    {
       "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
       "link": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
       "date": "2026-12-21T16:59:49Z",
       "description": "Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline. The post AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration appeared first on SecurityWeek.",
       "source": "securityweek.com"
-    },
-    {
-      "title": "IKEA Data Breach Exposes Customers’ Names and Emails in Hack of Review Partner",
-      "link": "https://cybersecuritynews.com/ikea-customer-data-breach/",
-      "date": "2026-12-21T16:41:48Z",
-      "description": "IKEA customers in several countries had their names, nicknames, and email addresses exposed after a cyberattack on Yotpo, the company that manages product reviews and ratings for the retailer. Some customers in Singapore also had order details exposed. Ingka Group, IKEA’s largest franchisee, confirmed the breach on December 17. As of Monday, December 21, the […] The post IKEA Data Breach Exposes…",
-      "source": "cybersecuritynews.com"
-    },
-    {
-      "title": "macOS syslogd Vulnerability CVE-2026-113929 Allows Local Apps to Gain Root Privileges",
-      "link": "https://cybersecuritynews.com/macos-syslogd-vulnerability/",
-      "date": "2026-12-21T16:28:45Z",
-      "description": "Apple has fixed a macOS vulnerability that could let an app running under a standard user account gain root privileges without a password prompt. The flaw, tracked as CVE-2026-113929, affects syslogd, a background service that handles system logs. Apple released the fix in macOS Golden Gate 27.3 on December 14, 2026. Its security advisory for […] The post macOS syslogd Vulnerability…",
-      "source": "cybersecuritynews.com"
     },
     {
       "title": "LastPass warns of new phishing attacks targeting master passwords",
@@ -115,20 +136,6 @@
       "source": "bleepingcomputer.com"
     },
     {
-      "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-      "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-      "date": "2026-12-21T15:10:41Z",
-      "description": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner",
-      "source": "thehackernews.com"
-    },
-    {
-      "title": "Hackers Flood skills.sh With 4,000+ Malicious AI Skills to Spread Windows Infostealer",
-      "link": "https://cybersecuritynews.com/skills-sh-malicious-ai-skills/",
-      "date": "2026-12-21T14:54:20Z",
-      "description": "Hackers pushed roughly 4,000+ suspected malicious AI coding skills into the skills.sh directory, using its “Hot” leaderboard to promote add-ons designed to deliver a Windows infostealer. In their December 21 report on LeaderboardCoup, JFrog Security researchers Yair Benamou and David Cohen identified 3,778 entries across 33 free Surge sites and roughly 1,200 more in about […] The post Hackers…",
-      "source": "cybersecuritynews.com"
-    },
-    {
       "title": "America's Cybersecurity Wake-Up Call",
       "link": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
       "date": "2026-12-21T14:00:24Z",
@@ -148,13 +155,6 @@
       "date": "2026-12-21T13:45:35Z",
       "description": "Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system. The post Quest Diagnostics Data Breach Impacts 2.45 Million People appeared first on SecurityWeek.",
       "source": "securityweek.com"
-    },
-    {
-      "title": "Hackers Target iPhone and Windows Users Through Compromised Website Hosting Malicious Code",
-      "link": "https://cybersecuritynews.com/compromised-website/",
-      "date": "2026-12-21T13:38:07Z",
-      "description": "A compromised website hosted traces of the Coruna iPhone exploit kit alongside a fake Cloudflare verification page that delivered malware to Windows users. The Windows page used ClickFix, a social engineering technique that tricks visitors into running a command on their own computer. The findings show two different threats on the same site, but they […] The post Hackers Target iPhone and…",
-      "source": "cybersecuritynews.com"
     },
     {
       "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
