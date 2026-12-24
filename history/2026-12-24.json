@@ -1,7 +1,77 @@
 {
   "date": "2026-12-24",
-  "count": 4,
+  "count": 11,
   "items": [
+    {
+      "id": "7ef77852ed6838e8459dd1387d2d1caa8d113552",
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "date": "2026-12-24T06:32:03Z",
+      "description": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
+      "source": "thehackernews.com",
+      "first_seen": "2026-12-24T07:06:17Z",
+      "last_seen": "2026-12-24T07:06:17Z"
+    },
+    {
+      "id": "91f8c60afc7e981dbbec5e79543f2aa201c04001",
+      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+      "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+      "date": "2026-12-24T06:29:15Z",
+      "description": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek.",
+      "source": "securityweek.com",
+      "first_seen": "2026-12-24T07:06:17Z",
+      "last_seen": "2026-12-24T07:06:17Z"
+    },
+    {
+      "id": "7cde67acb9b51eb8b09f53637a4dafce7d0418b9",
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "date": "2026-12-24T05:48:28Z",
+      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function",
+      "source": "thehackernews.com",
+      "first_seen": "2026-12-24T07:06:17Z",
+      "last_seen": "2026-12-24T07:06:17Z"
+    },
+    {
+      "id": "aba644f7ded37c548aaa8bcbc4f7df84b80775e5",
+      "title": "Fujifilm Cloud Breach May Have Exposed 15,761 Authentication Tokens and 684 Secrets",
+      "link": "https://cybersecuritynews.com/fujifilm-cloud-breach/",
+      "date": "2026-12-24T03:53:36Z",
+      "description": "FUJIFILM Business Innovation confirmed that a third party gained unauthorized access to the systems that handle authentication for its cloud services. In a December 23, 2026, update, the company said 15,761 authentication tokens and 684 client secrets may have been exposed. Fujifilm had not confirmed that any information was taken, made public, or misused. The […] The post Fujifilm Cloud Breach…",
+      "source": "cybersecuritynews.com",
+      "first_seen": "2026-12-24T07:06:17Z",
+      "last_seen": "2026-12-24T07:06:17Z"
+    },
+    {
+      "id": "b9d6db22b2992f498ebc4569e98f3eaadd08a160",
+      "title": "Hackers Target Microsoft IIS Servers With Over 400,000 Exploit Attempts in 12 Days",
+      "link": "https://cybersecuritynews.com/microsoft-iis-exploit-attempts/",
+      "date": "2026-12-24T03:49:20Z",
+      "description": "The Shadowserver Foundation recorded 406,697 attempts to exploit NemesIIS (CVE-2026-142748), a critical Microsoft ASP.NET flaw targeting vulnerable Internet Information Services (IIS) servers over 12 days ending December 20, 2026. Shadowserver’s honeypots, which are internet-facing sensors that record suspicious requests, counted attempts rather than successful breaches. Microsoft rates NemesIIS…",
+      "source": "cybersecuritynews.com",
+      "first_seen": "2026-12-24T07:06:17Z",
+      "last_seen": "2026-12-24T07:06:17Z"
+    },
+    {
+      "id": "ede35f82cf6b35266e418181496cc346e69221da",
+      "title": "Xerox Shares Jump 136% as AI Cyberattack Fears Bring Paper Back",
+      "link": "https://cybersecuritynews.com/xerox-shares-and-ai-cyberattack-fears/",
+      "date": "2026-12-24T03:45:33Z",
+      "description": "Xerox Holdings shares briefly traded at about $1.30 on December 22, roughly 136% above their December 16 close, as investors bet that fears of AI-assisted cyberattacks could revive demand for printed records. That figure captures an intraday price, not the closing gain or the session high. The stock reached $1.36 before closing at $1.25, up […] The post Xerox Shares Jump 136% as AI Cyberattack…",
+      "source": "cybersecuritynews.com",
+      "first_seen": "2026-12-24T07:06:17Z",
+      "last_seen": "2026-12-24T07:06:17Z"
+    },
+    {
+      "id": "8155e9e3f8aff3240520a163423b17ac1b215b14",
+      "title": "1.35 Million Casio Customers Exposed in Third-Party Yotpo Data Breach",
+      "link": "https://cybersecuritynews.com/casio-yotpo-data-breach/",
+      "date": "2026-12-24T02:53:01Z",
+      "description": "Casio Computer Co. says 1,350,867 customer records may have been exposed after an unauthorized party accessed servers operated by Yotpo, a vendor that supports product reviews and marketing data collection for its online stores. The December 22 disclosure covers online stores run by Casio and its group companies in Japan, the United States, and the […] The post 1.35 Million Casio Customers…",
+      "source": "cybersecuritynews.com",
+      "first_seen": "2026-12-24T07:06:17Z",
+      "last_seen": "2026-12-24T07:06:17Z"
+    },
     {
       "id": "df49ad172c5f258540c03bc8bc7c1f47ed54d6fb",
       "title": "Casio says Yotpo breach exposed 1.35 million customer records",
@@ -10,7 +80,7 @@
       "description": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
       "source": "bleepingcomputer.com",
       "first_seen": "2026-12-24T01:00:22Z",
-      "last_seen": "2026-12-24T01:00:22Z"
+      "last_seen": "2026-12-24T07:06:17Z"
     },
     {
       "id": "f94b65e16c37b7431aef12924685d2c9d6f1b357",
@@ -20,7 +90,7 @@
       "description": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
       "source": "bleepingcomputer.com",
       "first_seen": "2026-12-24T01:00:22Z",
-      "last_seen": "2026-12-24T01:00:22Z"
+      "last_seen": "2026-12-24T07:06:17Z"
     },
     {
       "id": "c537ce662d4c92fad58defdbb7163e151c05a925",
@@ -30,7 +100,7 @@
       "description": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
       "source": "darkreading.com",
       "first_seen": "2026-12-24T01:00:22Z",
-      "last_seen": "2026-12-24T01:00:22Z"
+      "last_seen": "2026-12-24T07:06:17Z"
     },
     {
       "id": "f561c5c1839de9744b2212087afc7f4a6cf17ce9",
@@ -40,7 +110,7 @@
       "description": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all",
       "source": "thehackernews.com",
       "first_seen": "2026-12-24T01:00:22Z",
-      "last_seen": "2026-12-24T01:00:22Z"
+      "last_seen": "2026-12-24T07:06:17Z"
     }
   ]
 }
