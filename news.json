@@ -1,7 +1,28 @@
 {
-  "last_updated": "2026-12-25T07:24:13Z",
-  "count": 35,
+  "last_updated": "2026-12-25T15:19:56Z",
+  "count": 30,
   "items": [
+    {
+      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+      "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+      "date": "2026-12-25T12:33:46Z",
+      "description": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek.",
+      "source": "securityweek.com"
+    },
+    {
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "date": "2026-12-25T10:01:01Z",
+      "description": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
+      "source": "thehackernews.com"
+    },
+    {
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "date": "2026-12-25T09:15:38Z",
+      "description": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices",
+      "source": "thehackernews.com"
+    },
     {
       "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
       "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
@@ -24,20 +45,6 @@
       "source": "thehackernews.com"
     },
     {
-      "title": "Zero-Click AirDrop Attack Lets Hackers Take Over iPhones Even With Contacts Only Enabled",
-      "link": "https://cybersecuritynews.com/zero-click-airdrop-attack/",
-      "date": "2026-12-25T03:56:08Z",
-      "description": "A zero-click AirDrop attack that took control of an iPhone even though the device was set to Contacts Only. An iPhone 18 Pro running iOS 27.3 received and opened a PDF without anyone touching the screen. The attack was a lab demonstration. Calif did not report finding it in use against iPhone owners. Apple had […] The post Zero-Click AirDrop Attack Lets Hackers Take Over iPhones Even With…",
-      "source": "cybersecuritynews.com"
-    },
-    {
-      "title": "Google Uncovers Year-Old Backdoor in Debian’s Anacron That Executes Hidden Payloads as Root",
-      "link": "https://cybersecuritynews.com/debian-anacron-backdoor/",
-      "date": "2026-12-25T02:41:25Z",
-      "description": "Google Security has uncovered a backdoor in Anacron, a Linux utility that runs scheduled tasks missed while a computer was switched off. The code was introduced in December 2025 and shipped in versions 2.3-46 through 2.3-53. It can execute a specific 4 KB payload as root, the account with full control of the system. Debian […] The post Google Uncovers Year-Old Backdoor in Debian’s Anacron That…",
-      "source": "cybersecuritynews.com"
-    },
-    {
       "title": "Singapore healthcare data breach impacts 1.1 million people",
       "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
       "date": "2026-12-24T20:35:45Z",
@@ -45,46 +52,11 @@
       "source": "bleepingcomputer.com"
     },
     {
-      "title": "CSB Bank Reports Unauthorized Transactions After Suspected Cyber Incident",
-      "link": "https://cybersecuritynews.com/csb-bank-cyber-incident/",
-      "date": "2026-12-24T17:33:56Z",
-      "description": "CSB Bank disclosed on December 24, 2026, that it had detected unauthorized transactions in some customer accounts and suspected a cyber incident was behind them. The Kerala-based private lender temporarily suspended some digital banking services after detecting the activity. It said those services were back online when it notified the Bombay Stock Exchange and the […] The post CSB Bank Reports…",
-      "source": "cybersecuritynews.com"
-    },
-    {
-      "title": "Hackers Target Trucking Firms With Android Spyware That Hijacks Calls and Security Codes",
-      "link": "https://cybersecuritynews.com/hackers-target-trucking-firms/",
-      "date": "2026-12-24T16:03:50Z",
-      "description": "Hackers are targeting European trucking and logistics firms with Android spyware that can redirect incoming calls, including automated calls that read out one-time security codes. The malware, a new version of CorpMDM, was disguised as a freight-exchange app. The same campaign used a fake fleet-tracking download to target Windows computers and phishing pages to capture […] The post Hackers…",
-      "source": "cybersecuritynews.com"
-    },
-    {
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "date": "2026-12-24T16:02:30Z",
-      "description": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
-      "source": "thehackernews.com"
-    },
-    {
-      "title": "Microsoft Finds ARTEX Hackers Exfiltrated 19.25 Million Financial Records Using AI Agents",
-      "link": "https://cybersecuritynews.com/microsoft-finds-artex-hackers/",
-      "date": "2026-12-24T15:30:57Z",
-      "description": "Microsoft uncovered evidence that attackers using the ARTEX AI framework stole financial and identity data and left some of it on a publicly accessible server. An attacker-generated task summary described the export of approximately 19.25 million records from six production database tables in nine minutes. Microsoft confirmed the types of information extracted, but the record […] The post…",
-      "source": "cybersecuritynews.com"
-    },
-    {
       "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
       "link": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
       "date": "2026-12-24T14:30:00Z",
       "description": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
       "source": "darkreading.com"
-    },
-    {
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-      "date": "2026-12-24T14:09:37Z",
-      "description": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility",
-      "source": "thehackernews.com"
     },
     {
       "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
@@ -147,13 +119,6 @@
       "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
       "date": "2026-12-24T08:59:53Z",
       "description": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek.",
-      "source": "securityweek.com"
-    },
-    {
-      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
-      "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
-      "date": "2026-12-24T06:29:15Z",
-      "description": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek.",
       "source": "securityweek.com"
     },
     {
