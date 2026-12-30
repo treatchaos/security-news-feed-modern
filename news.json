@@ -1,7 +1,28 @@
 {
-  "last_updated": "2026-12-30T00:00:07Z",
-  "count": 30,
+  "last_updated": "2026-12-30T05:18:00Z",
+  "count": 35,
   "items": [
+    {
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "date": "2026-12-30T02:38:42Z",
+      "description": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8. The demo gave visitors administrator credentials for",
+      "source": "thehackernews.com"
+    },
+    {
+      "title": "26-Year-Old Linux glibc Flaw Lets Users Gain Root Access Without an Admin Password",
+      "link": "https://cybersecuritynews.com/linux-glibc-privilege-escalation/",
+      "date": "2026-12-30T02:33:22Z",
+      "description": "A vulnerability in the GNU C Library, or glibc, lets a user with limited access gain root privileges on affected Linux systems without entering an administrator password. Wakefield researchers demonstrated the issue on Debian 12, where they gained root before the su utility displayed a password prompt. The glibc project disclosed CVE-2026-136270 on December 8, […] The post 26-Year-Old Linux…",
+      "source": "cybersecuritynews.com"
+    },
+    {
+      "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+      "link": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+      "date": "2026-12-30T02:00:00Z",
+      "description": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.",
+      "source": "darkreading.com"
+    },
     {
       "title": "PaperCut patches seven flaws exploited in zero-day attacks",
       "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
@@ -22,6 +43,13 @@
       "date": "2026-12-29T17:58:28Z",
       "description": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek.",
       "source": "securityweek.com"
+    },
+    {
+      "title": "Google Gemini Hacked – Attackers Steal Data from Two Gemini 4 AI Models",
+      "link": "https://cybersecuritynews.com/google-gemini-hacked/",
+      "date": "2026-12-29T16:36:27Z",
+      "description": "Google has confirmed that an intruder broke into a cloud testing environment over Christmas and copied code belonging to two of its Gemini 4 AI models. The company says it has found no sign that customer, user, or training data was accessed. The breach took place on December 24 and 25, 2026. Google disclosed it […] The post Google Gemini Hacked – Attackers Steal Data from Two Gemini 4 AI Models…",
+      "source": "cybersecuritynews.com"
     },
     {
       "title": "Wyoming declares state of emergency after flood of cyberattacks",
@@ -101,11 +129,11 @@
       "source": "thehackernews.com"
     },
     {
-      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-      "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-      "date": "2026-12-29T12:31:15Z",
-      "description": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p. It has been described as a shortcoming arising from the use of unvalidated external",
-      "source": "thehackernews.com"
+      "title": "Critical Apache ActiveMQ Flaw Lets Hackers Execute Malicious Code Without Login",
+      "link": "https://cybersecuritynews.com/apache-activemq-flaw/",
+      "date": "2026-12-29T11:14:58Z",
+      "description": "Apache has disclosed a critical vulnerability in Apache ActiveMQ Classic that could let a remote attacker run malicious code without logging in. The flaw, tracked as CVE-2026-149118, affects brokers running a vulnerable release that have a WebSocket connector an attacker can reach. Apache recommends upgrading to 5.19.13 or 6.4.1, depending on the release branch. Both […] The post Critical Apache…",
+      "source": "cybersecuritynews.com"
     },
     {
       "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
@@ -115,11 +143,39 @@
       "source": "securityweek.com"
     },
     {
+      "title": "Halo Confirms Hackers Actively Exploiting Halo2Shell 0-Day Vulnerability",
+      "link": "https://cybersecuritynews.com/halo2shell-0-day-exploit/",
+      "date": "2026-12-29T10:31:12Z",
+      "description": "Halo Service Solutions confirmed on December 28, 2026, that attackers had exploited the Halo2Shell zero-day vulnerability on some unpatched, self-hosted Halo instances. The flaw affects Halo’s ticket creation API and can let attackers gain administrator access without logging in. Halo said it had patched all vendor-hosted instances, including trials and test environments, and had found […] The…",
+      "source": "cybersecuritynews.com"
+    },
+    {
       "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
       "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
       "date": "2026-12-29T10:25:43Z",
       "description": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek.",
       "source": "securityweek.com"
+    },
+    {
+      "title": "Top 10 Best Data Privacy Management Software in 2027 [Ranked & Scored]",
+      "link": "https://cybersecuritynews.com/best-data-privacy-management/",
+      "date": "2026-12-29T10:19:24Z",
+      "description": "Privacy stopped being a policy problem and became a data-engineering problem: you cannot fulfill a deletion request against data you cannot find, and in 2027 more US states, deeper AI-governance rules, and shrinking DSAR deadlines punish teams still running privacy on spreadsheets. We scored ten platforms across discovery depth, DSAR automation, consent orchestration, and mid-market […] The post…",
+      "source": "cybersecuritynews.com"
+    },
+    {
+      "title": "ZDI-CAN-36614: ICONICS",
+      "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
+      "date": "2026-12-29T06:00:00Z",
+      "description": "A CVSS score 7.8 AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H severity vulnerability discovered by '06fe5fd2bc53027c4a3b7e395af0b850e7b8a044' was reported to the affected vendor on: 2026-12-29, 0 days ago. The vendor is given until 2027-04-28 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "source": "zerodayinitiative.com"
+    },
+    {
+      "title": "ZDI-CAN-36908: VMware",
+      "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
+      "date": "2026-12-29T06:00:00Z",
+      "description": "A CVSS score 7.6 AV:P/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H severity vulnerability discovered by 'Ankur Saini (@kernelm0de)' was reported to the affected vendor on: 2026-12-29, 0 days ago. The vendor is given until 2027-04-28 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "source": "zerodayinitiative.com"
     },
     {
       "title": "A Tour of Hacktivism in the United States",
@@ -133,13 +189,6 @@
       "link": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
       "date": "2026-12-28T14:00:00Z",
       "description": "A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals.",
-      "source": "darkreading.com"
-    },
-    {
-      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
-      "link": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
-      "date": "2026-12-24T14:30:00Z",
-      "description": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
       "source": "darkreading.com"
     },
     {
@@ -161,20 +210,6 @@
       "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
       "date": "2026-12-23T06:00:00Z",
       "description": "A CVSS score 7.8 AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Sechack' was reported to the affected vendor on: 2026-12-23, 6 days ago. The vendor is given until 2027-04-22 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
-      "source": "zerodayinitiative.com"
-    },
-    {
-      "title": "ZDI-CAN-37260: NVIDIA",
-      "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
-      "date": "2026-12-23T06:00:00Z",
-      "description": "A CVSS score 7.8 AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Anonymous' was reported to the affected vendor on: 2026-12-23, 6 days ago. The vendor is given until 2027-04-22 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
-      "source": "zerodayinitiative.com"
-    },
-    {
-      "title": "ZDI-CAN-36648: Adobe",
-      "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
-      "date": "2026-12-23T06:00:00Z",
-      "description": "A CVSS score 7.8 AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H severity vulnerability discovered by 'ec34394d515467db21e3e83d4fa34aa7' was reported to the affected vendor on: 2026-12-23, 6 days ago. The vendor is given until 2027-04-22 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com"
     },
     {
