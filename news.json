@@ -1,13 +1,76 @@
 {
-  "last_updated": "2027-01-01T03:23:44Z",
+  "last_updated": "2027-01-01T11:57:49Z",
   "count": 35,
   "items": [
     {
-      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
-      "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-      "date": "2027-01-01T02:03:26Z",
-      "description": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are",
+      "title": "Anthropic Admits Claude Shared Private Chat Titles With Outside Company for Over Two Years",
+      "link": "https://cybersecuritynews.com/claude-shared-private-chat-titles/",
+      "date": "2027-01-01T11:44:55Z",
+      "description": "Anthropic says it mistakenly sent private Claude chat titles to Sift, an outside company it uses to detect fraud and fake accounts. The sharing affected Claude on the web and Claude Desktop across all plans from June 2024 through December 2026. In its incident notice, Anthropic said Sift also received project and artifact titles, some […] The post Anthropic Admits Claude Shared Private Chat…",
+      "source": "cybersecuritynews.com"
+    },
+    {
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "date": "2027-01-01T11:30:00Z",
+      "description": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and",
       "source": "thehackernews.com"
+    },
+    {
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "date": "2027-01-01T11:20:28Z",
+      "description": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cybersecurity company blamed the incident on an internal red team exercise and",
+      "source": "thehackernews.com"
+    },
+    {
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "date": "2027-01-01T10:32:44Z",
+      "description": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud,\" the artificial",
+      "source": "thehackernews.com"
+    },
+    {
+      "title": "ProjectDiscovery Red Team Test Exposes CI/CD Secrets and Ships Signed Nuclei Probes",
+      "link": "https://cybersecuritynews.com/projectdiscovery-nuclei-supply-chain-breach/",
+      "date": "2027-01-01T09:49:19Z",
+      "description": "ProjectDiscovery’s internal security test spilled into public GitHub repositories on January 1, 2027, exposing build credentials and briefly distributing signed test templates to Nuclei users. StepSecurity reported that a leaked personal access token was used to change two sets of GitHub Actions and push templates into an official release. ProjectDiscovery said its own red team […] The post…",
+      "source": "cybersecuritynews.com"
+    },
+    {
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "date": "2027-01-01T07:02:29Z",
+      "description": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
+      "source": "thehackernews.com"
+    },
+    {
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "date": "2027-01-01T06:54:38Z",
+      "description": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not",
+      "source": "thehackernews.com"
+    },
+    {
+      "title": "Google’s Unreleased Gemini 4 Neon 2 AI Discovers Unfixed Linux Kernel Deadlock",
+      "link": "https://cybersecuritynews.com/gemini-4-neon-2/",
+      "date": "2027-01-01T05:51:13Z",
+      "description": "Google’s unreleased Gemini 4 Neon 2 AI identified a deadlock in an Intel audio driver during a blind review of 14 Linux kernel commits on December 28. The issue surfaced in a commit selected as a control because it had no known follow-up fix. The Sashiko design document says the team checked the finding against […] The post Google’s Unreleased Gemini 4 Neon 2 AI Discovers Unfixed Linux Kernel…",
+      "source": "cybersecuritynews.com"
+    },
+    {
+      "title": "Hackers Breach Foxit and Use Stolen Credentials to Access Customer Microsoft Entra ID Apps",
+      "link": "https://cybersecuritynews.com/foxit-microsoft-entra-id-breach/",
+      "date": "2027-01-01T05:26:30Z",
+      "description": "Hackers who breached Foxit’s Admin Console obtained credentials tied to customer integrations and used stolen application secrets to sign in to Microsoft Entra ID. In its December 31 incident notice, Foxit said attackers accessed some client secrets used for directory synchronization, along with credentials for SAML single sign-on. The company confirmed unauthorized Entra application sign-ins…",
+      "source": "cybersecuritynews.com"
+    },
+    {
+      "title": "Hackers Exploit iOS 27 Safari Flaws Using d0wnp0ur Exploit Kit to Steal iPhone Login Cookies",
+      "link": "https://cybersecuritynews.com/d0wnp0ur-ios-27-exploit-kit/",
+      "date": "2027-01-01T03:53:22Z",
+      "description": "Hackers deployed the d0wnp0ur exploit kit on live websites about 14 hours after a researcher published code targeting an iOS 27 Safari vulnerability. The kit tries to steal iPhone login cookies, but researchers have not confirmed that the attackers succeeded. Opening a website that carries the code can start an attack on a vulnerable iPhone […] The post Hackers Exploit iOS 27 Safari Flaws Using…",
+      "source": "cybersecuritynews.com"
     },
     {
       "title": "Virginia declares state of emergency over escalating AI cyberattacks",
@@ -15,20 +78,6 @@
       "date": "2026-12-31T20:56:54Z",
       "description": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
       "source": "bleepingcomputer.com"
-    },
-    {
-      "title": "France Shuts Down Passport, ID and Tax Websites Amid Cyberattacks and Data Breach",
-      "link": "https://cybersecuritynews.com/france-passport-and-tax-website-shutdown/",
-      "date": "2026-12-31T17:33:02Z",
-      "description": "France took its passport, national identity card and driver’s license website offline on Thursday, December 31, 2026, after confirming a data breach at France Titres. The government also shut down its main tax website that day, but for a different reason. The tax authority described its closure as a precaution amid a surge in cyberattacks, […] The post France Shuts Down Passport, ID and Tax…",
-      "source": "cybersecuritynews.com"
-    },
-    {
-      "title": "GitHub Warns Security Flaw Could Let Hackers Hijack Actions Workflows",
-      "link": "https://cybersecuritynews.com/github-actions-security-flaw/",
-      "date": "2026-12-31T17:20:01Z",
-      "description": "GitHub patched a security flaw that could have let attackers hijack some GitHub Actions workflows, the automated jobs developers use to test, build, and release software. The company temporarily reduced the service’s availability while it contained the issue and deployed a fix. GitHub says Actions is now operating normally and customers do not need to […] The post GitHub Warns Security Flaw…",
-      "source": "cybersecuritynews.com"
     },
     {
       "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
@@ -43,13 +92,6 @@
       "date": "2026-12-31T15:49:47Z",
       "description": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
       "source": "bleepingcomputer.com"
-    },
-    {
-      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-      "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-      "date": "2026-12-31T15:17:26Z",
-      "description": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories. In",
-      "source": "thehackernews.com"
     },
     {
       "title": "Zoho confirms data breach after hackers compromise employee accounts",
@@ -73,34 +115,6 @@
       "source": "darkreading.com"
     },
     {
-      "title": "Google to Secure Android 12+ App Connections Against Future Quantum Computing Attacks",
-      "link": "https://cybersecuritynews.com/android-post-quantum-secure/",
-      "date": "2026-12-31T12:54:07Z",
-      "description": "Google plans to bring quantum-resistant encryption to app connections on supported devices running Android 12 and later. The company is targeting January 2027 for a Google Play system update that will make hybrid post-quantum key exchange the preferred option for apps using Android’s default TLS settings. Users will not need to change any settings, but […] The post Google to Secure Android 12+…",
-      "source": "cybersecuritynews.com"
-    },
-    {
-      "title": "Hackers Pose as IT Support to Steal 43.8GB of Company Data in Just 80 Minutes",
-      "link": "https://cybersecuritynews.com/hackers-pose-as-it-support/",
-      "date": "2026-12-31T12:20:15Z",
-      "description": "Hackers posing as IT support staff stole roughly 43.8 GB of company data in about 80 minutes during a Nov. 27, 2026, intrusion. They used Microsoft’s legitimate AzCopy utility to upload files to Azure cloud storage. The 80 minutes refers to the upload itself, not the time from the first contact with an employee to […] The post Hackers Pose as IT Support to Steal 43.8GB of Company Data in Just 80…",
-      "source": "cybersecuritynews.com"
-    },
-    {
-      "title": "Crypto.com Warns Customer Transaction Data May Be Exposed After ScyllaDB Hack",
-      "link": "https://cybersecuritynews.com/crypto-com-scylladb-hack/",
-      "date": "2026-12-31T12:11:54Z",
-      "description": "Crypto.com warned on December 31 that transaction data belonging to some customers of its Exchange trading platform may have been exposed in a security incident at ScyllaDB, a third-party database provider. The company said it had contacted everyone it identified as potentially affected and was still managing the incident. “Customer funds are safe and were […] The post Crypto.com Warns Customer…",
-      "source": "cybersecuritynews.com"
-    },
-    {
-      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-      "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-      "date": "2026-12-31T11:54:01Z",
-      "description": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post. \"We took",
-      "source": "thehackernews.com"
-    },
-    {
       "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
       "link": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
       "date": "2026-12-31T10:47:21Z",
@@ -122,20 +136,6 @@
       "source": "securityweek.com"
     },
     {
-      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-      "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-      "date": "2026-12-31T08:51:31Z",
-      "description": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence that the incident had any material impact, with no source code, customer or",
-      "source": "thehackernews.com"
-    },
-    {
-      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
-      "date": "2026-12-31T08:48:35Z",
-      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console flaws added to the KEV catalog are listed below - CVE-2026-107101 (CVSS score: 9.2) - An",
-      "source": "thehackernews.com"
-    },
-    {
       "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
       "link": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
       "date": "2026-12-31T08:33:19Z",
@@ -153,35 +153,35 @@
       "title": "ZDI-CAN-38205: PDF-XChange",
       "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
       "date": "2026-12-31T06:00:00Z",
-      "description": "A CVSS score 3.3 AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N severity vulnerability discovered by 'Sechack' was reported to the affected vendor on: 2026-12-31, 0 days ago. The vendor is given until 2027-04-30 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "description": "A CVSS score 3.3 AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N severity vulnerability discovered by 'Sechack' was reported to the affected vendor on: 2026-12-31, 1 days ago. The vendor is given until 2027-04-30 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com"
     },
     {
       "title": "ZDI-CAN-38165: PDF-XChange",
       "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
       "date": "2026-12-31T06:00:00Z",
-      "description": "A CVSS score 3.3 AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N severity vulnerability discovered by 'Sechack' was reported to the affected vendor on: 2026-12-31, 0 days ago. The vendor is given until 2027-04-30 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "description": "A CVSS score 3.3 AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N severity vulnerability discovered by 'Sechack' was reported to the affected vendor on: 2026-12-31, 1 days ago. The vendor is given until 2027-04-30 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com"
     },
     {
       "title": "ZDI-CAN-38188: PDF-XChange",
       "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
       "date": "2026-12-31T06:00:00Z",
-      "description": "A CVSS score 3.3 AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N severity vulnerability discovered by 'Sechack' was reported to the affected vendor on: 2026-12-31, 0 days ago. The vendor is given until 2027-04-30 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "description": "A CVSS score 3.3 AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N severity vulnerability discovered by 'Sechack' was reported to the affected vendor on: 2026-12-31, 1 days ago. The vendor is given until 2027-04-30 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com"
     },
     {
       "title": "ZDI-CAN-38418: PDF-XChange",
       "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
       "date": "2026-12-31T06:00:00Z",
-      "description": "A CVSS score 3.3 AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N severity vulnerability discovered by 'Sechack' was reported to the affected vendor on: 2026-12-31, 0 days ago. The vendor is given until 2027-04-30 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "description": "A CVSS score 3.3 AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N severity vulnerability discovered by 'Sechack' was reported to the affected vendor on: 2026-12-31, 1 days ago. The vendor is given until 2027-04-30 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com"
     },
     {
       "title": "ZDI-CAN-38460: PDF-XChange",
       "link": "http://www.zerodayinitiative.com/advisories/upcoming/",
       "date": "2026-12-31T06:00:00Z",
-      "description": "A CVSS score 7.8 AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Sechack' was reported to the affected vendor on: 2026-12-31, 0 days ago. The vendor is given until 2027-04-30 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
+      "description": "A CVSS score 7.8 AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H severity vulnerability discovered by 'Sechack' was reported to the affected vendor on: 2026-12-31, 1 days ago. The vendor is given until 2027-04-30 to publish a fix or workaround. Once the vendor has created and tested a patch we will coordinate the release of a public advisory.",
       "source": "zerodayinitiative.com"
     },
     {
